@@ -54,7 +54,7 @@
 					"type": "Helicoptero",
 					"properties": {
 						"initially-visible": true,
-						"initial-animation": "Animation 1",
+						"initial-animation": "Volar",
 						"initial-frame": 0,
 						"enable-collisions": true,
 						"live-preview": false
@@ -87,10 +87,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 394.42909310242027,
-						"y": 197.50914533293644,
-						"width": 309.8096475396762,
-						"height": 231.35784969495168,
+						"x": 411.5617348101099,
+						"y": 210.52672553155773,
+						"width": 352.56971161340135,
+						"height": 267.886562670151,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -138,10 +138,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 1336,
-						"y": -87,
-						"width": 179,
-						"height": 103,
+						"x": 1054.0855021838959,
+						"y": -162.99742681049796,
+						"width": 148.3038150631536,
+						"height": 85.33683213131184,
 						"originX": 0.547486033519553,
 						"originY": 0.41747572815533984,
 						"color": [
@@ -189,10 +189,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 1096,
-						"y": -162,
-						"width": 173.56733291946802,
-						"height": 241.71408661539834,
+						"x": 1337.6239020499931,
+						"y": -265.4991329319739,
+						"width": 333.8035467840642,
+						"height": 464.86293280387514,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -240,10 +240,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 1620,
-						"y": -232,
-						"width": 360.97655888149166,
-						"height": 371.2042280498006,
+						"x": 1661.3810069353297,
+						"y": -273.9916018063104,
+						"width": 443.1787394656604,
+						"height": 455.7354704171874,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
