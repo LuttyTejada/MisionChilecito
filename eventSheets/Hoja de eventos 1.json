@@ -70,7 +70,7 @@
 						{
 							"id": "on-collision-with-another-object",
 							"objectClass": "Helicoptero",
-							"sid": 831194214609444,
+							"sid": 796506337839621,
 							"parameters": {
 								"object": "Ave"
 							}
@@ -78,14 +78,23 @@
 					],
 					"actions": [
 						{
-							"id": "destroy",
+							"id": "stop-animation",
 							"objectClass": "Ave",
-							"sid": 853619570602152
+							"sid": 507003109429721
+						},
+						{
+							"id": "set-enabled",
+							"objectClass": "Ave",
+							"sid": 330809434394791,
+							"behaviorType": "Bala",
+							"parameters": {
+								"state": "disabled"
+							}
 						},
 						{
 							"id": "set-animation",
 							"objectClass": "Helicoptero",
-							"sid": 741591776497838,
+							"sid": 411913931064018,
 							"parameters": {
 								"animation": "\"Destruir\"",
 								"from": "beginning"
@@ -94,7 +103,7 @@
 						{
 							"id": "wait",
 							"objectClass": "System",
-							"sid": 933912483099925,
+							"sid": 708771063273042,
 							"parameters": {
 								"seconds": "0.5",
 								"use-timescale": true
@@ -103,10 +112,10 @@
 						{
 							"id": "restart-layout",
 							"objectClass": "System",
-							"sid": 413890130169061
+							"sid": 525984653381026
 						}
 					],
-					"sid": 553509567896522
+					"sid": 226016650495031
 				},
 				{
 					"eventType": "block",
@@ -122,9 +131,13 @@
 					],
 					"actions": [
 						{
-							"id": "destroy",
+							"id": "set-enabled",
 							"objectClass": "Roca1",
-							"sid": 805505537598757
+							"sid": 951343000370918,
+							"behaviorType": "Bala",
+							"parameters": {
+								"state": "disabled"
+							}
 						},
 						{
 							"id": "set-animation",
@@ -166,9 +179,13 @@
 					],
 					"actions": [
 						{
-							"id": "destroy",
+							"id": "set-enabled",
 							"objectClass": "Roca2",
-							"sid": 608417905833528
+							"sid": 480337279162919,
+							"behaviorType": "Bala",
+							"parameters": {
+								"state": "disabled"
+							}
 						},
 						{
 							"id": "set-animation",
@@ -202,7 +219,7 @@
 						{
 							"id": "every-x-seconds",
 							"objectClass": "System",
-							"sid": 870412781626459,
+							"sid": 874226213289432,
 							"parameters": {
 								"interval-seconds": "random(2,4)"
 							}
@@ -212,18 +229,18 @@
 						{
 							"id": "create-object",
 							"objectClass": "System",
-							"sid": 364089130308391,
+							"sid": 643937586310860,
 							"parameters": {
 								"object-to-create": "Ave",
-								"layer": "1",
-								"x": "1300",
-								"y": "random(80, 260)",
+								"layer": "0",
+								"x": "2000",
+								"y": "random(150, 410)",
 								"create-hierarchy": false,
 								"template-name": "\"\""
 							}
 						}
 					],
-					"sid": 553809387925136
+					"sid": 425089405990741
 				},
 				{
 					"eventType": "block",
@@ -231,9 +248,9 @@
 						{
 							"id": "every-x-seconds",
 							"objectClass": "System",
-							"sid": 685927605459743,
+							"sid": 382222678017251,
 							"parameters": {
-								"interval-seconds": "random(3.2,6)"
+								"interval-seconds": "random(6,9)"
 							}
 						}
 					],
@@ -241,18 +258,18 @@
 						{
 							"id": "create-object",
 							"objectClass": "System",
-							"sid": 405023576448858,
+							"sid": 549267226758063,
 							"parameters": {
 								"object-to-create": "Roca1",
-								"layer": "1",
-								"x": "1300",
-								"y": "random(650, 720)",
+								"layer": "0",
+								"x": "2000",
+								"y": "random(920, 1000)",
 								"create-hierarchy": false,
 								"template-name": "\"\""
 							}
 						}
 					],
-					"sid": 334902226673920
+					"sid": 932235240888045
 				},
 				{
 					"eventType": "block",
@@ -270,12 +287,12 @@
 						{
 							"id": "create-object",
 							"objectClass": "System",
-							"sid": 267979045156828,
+							"sid": 246411173449416,
 							"parameters": {
 								"object-to-create": "Roca2",
-								"layer": "1",
-								"x": "1300",
-								"y": "random(550, 720)",
+								"layer": "0",
+								"x": "2000",
+								"y": "random(850, 980)",
 								"create-hierarchy": false,
 								"template-name": "\"\""
 							}
