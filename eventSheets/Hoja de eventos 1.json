@@ -12,6 +12,36 @@
 			"sid": 475079680210613
 		},
 		{
+			"eventType": "variable",
+			"name": "NivelActual",
+			"type": "number",
+			"initialValue": "1",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 576066484739445
+		},
+		{
+			"eventType": "variable",
+			"name": "TiempoNivel",
+			"type": "number",
+			"initialValue": "0",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 248025853743142
+		},
+		{
+			"eventType": "variable",
+			"name": "DuracionNivel",
+			"type": "number",
+			"initialValue": "30",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 732007850395643
+		},
+		{
 			"eventType": "block",
 			"conditions": [
 				{
@@ -56,6 +86,95 @@
 				}
 			],
 			"sid": 750496148945895
+		},
+		{
+			"eventType": "group",
+			"disabled": false,
+			"title": "Gestion de Niveles",
+			"description": "",
+			"isActiveOnStart": true,
+			"children": [
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "on-start-of-layout",
+							"objectClass": "System",
+							"sid": 218550922150140
+						}
+					],
+					"actions": [
+						{
+							"id": "set-eventvar-value",
+							"objectClass": "System",
+							"sid": 283346264999327,
+							"parameters": {
+								"variable": "TiempoNivel",
+								"value": "0"
+							}
+						}
+					],
+					"sid": 804291304565943
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "every-tick",
+							"objectClass": "System",
+							"sid": 229422551647640
+						}
+					],
+					"actions": [
+						{
+							"id": "add-to-eventvar",
+							"objectClass": "System",
+							"sid": 412064386885592,
+							"parameters": {
+								"variable": "TiempoNivel",
+								"value": "dt"
+							}
+						}
+					],
+					"sid": 159413831251687
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "compare-eventvar",
+							"objectClass": "System",
+							"sid": 160384906003380,
+							"parameters": {
+								"variable": "TiempoNivel",
+								"comparison": 5,
+								"value": "DuracionNivel"
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "add-to-eventvar",
+							"objectClass": "System",
+							"sid": 506387182169850,
+							"parameters": {
+								"variable": "NivelActual",
+								"value": "1"
+							}
+						},
+						{
+							"id": "go-to-layout-by-name",
+							"objectClass": "System",
+							"sid": 718072205275131,
+							"parameters": {
+								"layout": "\"Nivel \" & NivelActual"
+							}
+						}
+					],
+					"sid": 696078534279291
+				}
+			],
+			"sid": 787474075185159
 		},
 		{
 			"eventType": "group",

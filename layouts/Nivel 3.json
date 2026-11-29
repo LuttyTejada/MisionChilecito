@@ -1,5 +1,5 @@
 {
-	"name": "Escena 1",
+	"name": "Nivel 3",
 	"layers": [
 		{
 			"name": "Nivel1",
@@ -25,8 +25,8 @@
 						"blend-margin-x": 0.1,
 						"blend-margin-y": 0.1
 					},
-					"uid": 2,
-					"sid": 313265870097823,
+					"uid": 12,
+					"sid": 567180774284700,
 					"tags": "",
 					"instanceVariables": {},
 					"behaviors": {},
@@ -59,8 +59,8 @@
 						"enable-collisions": true,
 						"live-preview": false
 					},
-					"uid": 5,
-					"sid": 667050795459864,
+					"uid": 13,
+					"sid": 133762067763071,
 					"tags": "",
 					"instanceVariables": {},
 					"behaviors": {
@@ -112,8 +112,8 @@
 						"enable-collisions": true,
 						"live-preview": false
 					},
-					"uid": 4,
-					"sid": 818309914641667,
+					"uid": 14,
+					"sid": 303529422986663,
 					"tags": "",
 					"instanceVariables": {},
 					"behaviors": {
@@ -163,8 +163,8 @@
 						"enable-collisions": true,
 						"live-preview": false
 					},
-					"uid": 6,
-					"sid": 237357508795779,
+					"uid": 15,
+					"sid": 794593596165227,
 					"tags": "",
 					"instanceVariables": {},
 					"behaviors": {
@@ -214,8 +214,8 @@
 						"enable-collisions": true,
 						"live-preview": false
 					},
-					"uid": 3,
-					"sid": 267061763253475,
+					"uid": 16,
+					"sid": 749887181260028,
 					"tags": "",
 					"instanceVariables": {},
 					"behaviors": {
@@ -243,7 +243,7 @@
 						"x": 959,
 						"y": -197,
 						"width": 156.81466898023356,
-						"height": 126.89269999774596,
+						"height": 126.89269999774595,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -257,7 +257,7 @@
 					}
 				}
 			],
-			"sid": 563955376292627,
+			"sid": 419258082432338,
 			"effectTypes": [],
 			"isInitiallyVisible": true,
 			"isInitiallyInteractive": true,
@@ -288,7 +288,7 @@
 			"global": false
 		}
 	],
-	"sid": 655678904880641,
+	"sid": 340731141742338,
 	"nonworld-instances": [],
 	"effectTypes": [],
 	"width": 1920,
