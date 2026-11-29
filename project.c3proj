@@ -54,11 +54,9 @@
 		"items": [
 			"Fondo",
 			"Helicoptero",
-			"Ave",
 			"Roca1",
 			"Roca2",
-			"Nube",
-			"Fondo2"
+			"Ave"
 		],
 		"subfolders": []
 	},

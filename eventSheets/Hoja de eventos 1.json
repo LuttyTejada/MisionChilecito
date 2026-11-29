@@ -19,7 +19,7 @@
 			"comment": "",
 			"isStatic": false,
 			"isConstant": false,
-			"sid": 692948185534127
+			"sid": 576066484739445
 		},
 		{
 			"eventType": "variable",
@@ -29,7 +29,7 @@
 			"comment": "",
 			"isStatic": false,
 			"isConstant": false,
-			"sid": 401287321198340
+			"sid": 248025853743142
 		},
 		{
 			"eventType": "variable",
@@ -39,7 +39,7 @@
 			"comment": "",
 			"isStatic": false,
 			"isConstant": false,
-			"sid": 653709151927083
+			"sid": 732007850395643
 		},
 		{
 			"eventType": "block",
@@ -88,26 +88,93 @@
 			"sid": 750496148945895
 		},
 		{
-			"eventType": "block",
-			"conditions": [
+			"eventType": "group",
+			"disabled": false,
+			"title": "Gestion de Niveles",
+			"description": "",
+			"isActiveOnStart": true,
+			"children": [
 				{
-					"id": "on-start-of-layout",
-					"objectClass": "System",
-					"sid": 653503550347066
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "on-start-of-layout",
+							"objectClass": "System",
+							"sid": 218550922150140
+						}
+					],
+					"actions": [
+						{
+							"id": "set-eventvar-value",
+							"objectClass": "System",
+							"sid": 283346264999327,
+							"parameters": {
+								"variable": "TiempoNivel",
+								"value": "0"
+							}
+						}
+					],
+					"sid": 804291304565943
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "every-tick",
+							"objectClass": "System",
+							"sid": 229422551647640
+						}
+					],
+					"actions": [
+						{
+							"id": "add-to-eventvar",
+							"objectClass": "System",
+							"sid": 412064386885592,
+							"parameters": {
+								"variable": "TiempoNivel",
+								"value": "dt"
+							}
+						}
+					],
+					"sid": 159413831251687
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "compare-eventvar",
+							"objectClass": "System",
+							"sid": 160384906003380,
+							"parameters": {
+								"variable": "TiempoNivel",
+								"comparison": 5,
+								"value": "DuracionNivel"
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "add-to-eventvar",
+							"objectClass": "System",
+							"sid": 506387182169850,
+							"parameters": {
+								"variable": "NivelActual",
+								"value": "1"
+							}
+						},
+						{
+							"id": "go-to-layout-by-name",
+							"objectClass": "System",
+							"sid": 718072205275131,
+							"parameters": {
+								"layout": "\"Nivel \" & NivelActual"
+							}
+						}
+					],
+					"sid": 696078534279291
 				}
 			],
-			"actions": [
-				{
-					"id": "set-eventvar-value",
-					"objectClass": "System",
-					"sid": 606238739402475,
-					"parameters": {
-						"variable": "NivelActual",
-						"value": "1"
-					}
-				}
-			],
-			"sid": 982602866172572
+			"sid": 787474075185159
 		},
 		{
 			"eventType": "group",
@@ -122,7 +189,7 @@
 						{
 							"id": "on-collision-with-another-object",
 							"objectClass": "Helicoptero",
-							"sid": 831194214609444,
+							"sid": 796506337839621,
 							"parameters": {
 								"object": "Ave"
 							}
@@ -130,14 +197,23 @@
 					],
 					"actions": [
 						{
-							"id": "destroy",
+							"id": "stop-animation",
 							"objectClass": "Ave",
-							"sid": 853619570602152
+							"sid": 507003109429721
+						},
+						{
+							"id": "set-enabled",
+							"objectClass": "Ave",
+							"sid": 330809434394791,
+							"behaviorType": "Bala",
+							"parameters": {
+								"state": "disabled"
+							}
 						},
 						{
 							"id": "set-animation",
 							"objectClass": "Helicoptero",
-							"sid": 741591776497838,
+							"sid": 411913931064018,
 							"parameters": {
 								"animation": "\"Destruir\"",
 								"from": "beginning"
@@ -146,7 +222,7 @@
 						{
 							"id": "wait",
 							"objectClass": "System",
-							"sid": 933912483099925,
+							"sid": 708771063273042,
 							"parameters": {
 								"seconds": "0.5",
 								"use-timescale": true
@@ -155,10 +231,10 @@
 						{
 							"id": "restart-layout",
 							"objectClass": "System",
-							"sid": 213853850141228
+							"sid": 525984653381026
 						}
 					],
-					"sid": 553509567896522
+					"sid": 226016650495031
 				},
 				{
 					"eventType": "block",
@@ -174,9 +250,13 @@
 					],
 					"actions": [
 						{
-							"id": "destroy",
+							"id": "set-enabled",
 							"objectClass": "Roca1",
-							"sid": 805505537598757
+							"sid": 951343000370918,
+							"behaviorType": "Bala",
+							"parameters": {
+								"state": "disabled"
+							}
 						},
 						{
 							"id": "set-animation",
@@ -218,9 +298,13 @@
 					],
 					"actions": [
 						{
-							"id": "destroy",
+							"id": "set-enabled",
 							"objectClass": "Roca2",
-							"sid": 608417905833528
+							"sid": 480337279162919,
+							"behaviorType": "Bala",
+							"parameters": {
+								"state": "disabled"
+							}
 						},
 						{
 							"id": "set-animation",
@@ -254,7 +338,7 @@
 						{
 							"id": "every-x-seconds",
 							"objectClass": "System",
-							"sid": 870412781626459,
+							"sid": 874226213289432,
 							"parameters": {
 								"interval-seconds": "random(2,4)"
 							}
@@ -264,18 +348,18 @@
 						{
 							"id": "create-object",
 							"objectClass": "System",
-							"sid": 649838276914439,
+							"sid": 643937586310860,
 							"parameters": {
 								"object-to-create": "Ave",
-								"layer": "1",
+								"layer": "0",
 								"x": "2000",
-								"y": "random(150, 400)",
+								"y": "random(150, 410)",
 								"create-hierarchy": false,
 								"template-name": "\"\""
 							}
 						}
 					],
-					"sid": 553809387925136
+					"sid": 425089405990741
 				},
 				{
 					"eventType": "block",
@@ -283,7 +367,7 @@
 						{
 							"id": "every-x-seconds",
 							"objectClass": "System",
-							"sid": 745017145944074,
+							"sid": 382222678017251,
 							"parameters": {
 								"interval-seconds": "random(6,9)"
 							}
@@ -293,10 +377,10 @@
 						{
 							"id": "create-object",
 							"objectClass": "System",
-							"sid": 470703768126854,
+							"sid": 549267226758063,
 							"parameters": {
 								"object-to-create": "Roca1",
-								"layer": "1",
+								"layer": "0",
 								"x": "2000",
 								"y": "random(920, 1000)",
 								"create-hierarchy": false,
@@ -304,7 +388,7 @@
 							}
 						}
 					],
-					"sid": 334902226673920
+					"sid": 932235240888045
 				},
 				{
 					"eventType": "block",
@@ -312,9 +396,9 @@
 						{
 							"id": "every-x-seconds",
 							"objectClass": "System",
-							"sid": 538621149302959,
+							"sid": 106130044264853,
 							"parameters": {
-								"interval-seconds": "random(0.5,7.5)"
+								"interval-seconds": "random(0.5,8)"
 							}
 						}
 					],
@@ -322,12 +406,12 @@
 						{
 							"id": "create-object",
 							"objectClass": "System",
-							"sid": 362866185077638,
+							"sid": 246411173449416,
 							"parameters": {
 								"object-to-create": "Roca2",
-								"layer": "1",
+								"layer": "0",
 								"x": "2000",
-								"y": "random(840, 1000)",
+								"y": "random(850, 980)",
 								"create-hierarchy": false,
 								"template-name": "\"\""
 							}
@@ -337,95 +421,6 @@
 				}
 			],
 			"sid": 208023840563344
-		},
-		{
-			"eventType": "group",
-			"disabled": false,
-			"title": "Gestión de Niveles",
-			"description": "",
-			"isActiveOnStart": true,
-			"children": [
-				{
-					"eventType": "block",
-					"conditions": [
-						{
-							"id": "on-start-of-layout",
-							"objectClass": "System",
-							"sid": 789245817235425
-						}
-					],
-					"actions": [
-						{
-							"id": "set-eventvar-value",
-							"objectClass": "System",
-							"sid": 575175943875665,
-							"parameters": {
-								"variable": "TiempoNivel",
-								"value": "0"
-							}
-						}
-					],
-					"sid": 380561770479391
-				},
-				{
-					"eventType": "block",
-					"conditions": [
-						{
-							"id": "every-tick",
-							"objectClass": "System",
-							"sid": 197873422463811
-						}
-					],
-					"actions": [
-						{
-							"id": "add-to-eventvar",
-							"objectClass": "System",
-							"sid": 404542557515642,
-							"parameters": {
-								"variable": "TiempoNivel",
-								"value": "dt"
-							}
-						}
-					],
-					"sid": 999338091282168
-				},
-				{
-					"eventType": "block",
-					"conditions": [
-						{
-							"id": "compare-eventvar",
-							"objectClass": "System",
-							"sid": 310986948529893,
-							"parameters": {
-								"variable": "TiempoNivel",
-								"comparison": 5,
-								"value": "DuracionNivel"
-							}
-						}
-					],
-					"actions": [
-						{
-							"id": "add-to-eventvar",
-							"objectClass": "System",
-							"sid": 579837189415830,
-							"parameters": {
-								"variable": "NivelActual",
-								"value": "1"
-							}
-						},
-						{
-							"id": "go-to-layout-by-name",
-							"objectClass": "System",
-							"sid": 989633397798553,
-							"parameters": {
-								"layout": "\"Nivel \" & NivelActual"
-							}
-						}
-					],
-					"sid": 516242691180906
-				}
-			],
-			"sid": 955079152811634
 		}
 	],
 	"sid": 355586319181800
