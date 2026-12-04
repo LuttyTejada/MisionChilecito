@@ -1,0 +1,115 @@
+{
+	"name": "NubeOscura",
+	"plugin-id": "Sprite",
+	"sid": 950432306569321,
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"instanceVariables": [],
+	"behaviorTypes": [
+		{
+			"behaviorId": "Bullet",
+			"name": "Bala",
+			"sid": 477384089639708
+		},
+		{
+			"behaviorId": "destroy",
+			"name": "DestruirFuera",
+			"sid": 455196727670882
+		}
+	],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 552,
+						"height": 240,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 1439866,
+						"collisionPoly": {
+							"points": [
+								0.11775362318840579,
+								0.041666666666666664,
+								0.5652173913043478,
+								0.07083333333333333,
+								0.855072463768116,
+								0.26666666666666666,
+								0.9528985507246377,
+								0.49166666666666664,
+								0.9637681159420289,
+								0.5458333333333333,
+								0.9710144927536232,
+								0.8458333333333333,
+								0.8369565217391305,
+								0.9166666666666666,
+								0.5253623188405797,
+								0.9333333333333333,
+								0.04891304347826087,
+								0.8,
+								0.021739130434782608,
+								0.19583333333333333
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					},
+					{
+						"width": 541,
+						"height": 237,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 9959278,
+						"collisionPoly": {
+							"points": [
+								0.14417744916820702,
+								0.046413502109704644,
+								0.5471349353049908,
+								0.07172995780590717,
+								0.8317929759704251,
+								0.3080168776371308,
+								0.9537892791127541,
+								0.540084388185654,
+								0.9759704251386322,
+								0.8523206751054853,
+								0.8096118299445472,
+								0.9240506329113924,
+								0.5083179297597042,
+								0.9409282700421941,
+								0.2513863216266174,
+								0.9156118143459916,
+								0.04066543438077634,
+								0.7890295358649789,
+								0.029574861367837338,
+								0.7257383966244726,
+								0.06284658040665435,
+								0.14345991561181434
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 836626384559846,
+				"name": "Animation 1",
+				"isLooping": true,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 2
+			}
+		],
+		"subfolders": []
+	}
+}

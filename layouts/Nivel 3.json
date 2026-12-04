@@ -81,6 +81,9 @@
 								"bound-by": "edge",
 								"region": "viewport"
 							}
+						},
+						"Temporizador": {
+							"properties": {}
 						}
 					},
 					"materialSurfaceType": "smooth",
@@ -158,7 +161,7 @@
 					"type": "Roca2",
 					"properties": {
 						"initially-visible": true,
-						"initial-animation": "Animation 1",
+						"initial-animation": "roca1",
 						"initial-frame": 0,
 						"enable-collisions": true,
 						"live-preview": false

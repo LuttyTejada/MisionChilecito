@@ -24,6 +24,49 @@
 				"frames": [
 					{
 						"width": 682,
+						"height": 619,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 6040366,
+						"collisionPoly": {
+							"points": [
+								0.6217008797653959,
+								0.9224555735056543,
+								0.33870967741935487,
+								0.8481421647819063,
+								0.24193548387096775,
+								0.5848142164781907,
+								0.2052785923753666,
+								0.3473344103392568,
+								0.20087976539589447,
+								0,
+								0.8460410557184751,
+								0.037156704361874016,
+								0.6994134897360704,
+								0.7964458804523424
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 120645057898415,
+				"name": "roca nivel 2",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 5
+			},
+			{
+				"frames": [
+					{
+						"width": 682,
 						"height": 762,
 						"originX": 0.5,
 						"originY": 0.5,

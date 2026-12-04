@@ -36,6 +36,13 @@
 		},
 		{
 			"type": "behavior",
+			"id": "Timer",
+			"name": "Temporizador",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "behavior",
 			"id": "bound",
 			"name": "Restringido a",
 			"author": "Scirra",
@@ -47,6 +54,13 @@
 			"name": "Destruir fuera",
 			"author": "Scirra",
 			"bundled": false
+		},
+		{
+			"type": "behavior",
+			"id": "solid",
+			"name": "Sólido",
+			"author": "Scirra",
+			"bundled": false
 		}
 	],
 	"uniqueId": "k9d98vn3jj7",
@@ -56,7 +70,12 @@
 			"Helicoptero",
 			"Roca1",
 			"Roca2",
-			"Ave"
+			"Ave",
+			"Fondo2Valle",
+			"NubeOscura",
+			"MetaNivel2",
+			"ExplosionAve",
+			"ExplosionRoca"
 		],
 		"subfolders": []
 	},
