@@ -1,5 +1,5 @@
 {
-	"name": "MetaNivel2",
+	"name": "Meta",
 	"plugin-id": "Sprite",
 	"sid": 590811415150477,
 	"isGlobal": false,
@@ -20,6 +20,45 @@
 	"effectTypes": [],
 	"animations": {
 		"items": [
+			{
+				"frames": [
+					{
+						"width": 1128,
+						"height": 634,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 8310373,
+						"collisionPoly": {
+							"points": [
+								0.18882978723404248,
+								0.44006309148264977,
+								0.8058510638297873,
+								0.46372239747634064,
+								1,
+								0.9495268138801262,
+								1,
+								1,
+								0.018617021276595744,
+								0.998422712933754
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 843013370092704,
+				"name": "Nivel1",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 5
+			},
 			{
 				"frames": [
 					{
@@ -52,7 +91,7 @@
 					}
 				],
 				"sid": 782113952117913,
-				"name": "Animation 1",
+				"name": "Nivel2",
 				"isLooping": false,
 				"isPingPong": false,
 				"repeatCount": 1,

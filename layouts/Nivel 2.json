@@ -51,10 +51,10 @@
 					}
 				},
 				{
-					"type": "MetaNivel2",
+					"type": "Meta",
 					"properties": {
 						"initially-visible": true,
-						"initial-animation": "Animation 1",
+						"initial-animation": "Nivel2",
 						"initial-frame": 0,
 						"enable-collisions": true,
 						"live-preview": false
@@ -143,10 +143,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 365.5868094898385,
-						"y": 715.9357262198968,
-						"width": 471.55717102492684,
-						"height": 358.2946166029271,
+						"x": 396,
+						"y": 250,
+						"width": 352.569712,
+						"height": 267.886563,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
