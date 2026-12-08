@@ -1,0 +1,12 @@
+{
+	"name": "Mouse",
+	"plugin-id": "Mouse",
+	"sid": 481463335007621,
+	"singleglobal-inst": {
+		"type": "Mouse",
+		"properties": {},
+		"uid": 33,
+		"sid": 596798843915248,
+		"tags": ""
+	}
+}

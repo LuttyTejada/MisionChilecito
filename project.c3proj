@@ -8,6 +8,20 @@
 	"usedAddons": [
 		{
 			"type": "plugin",
+			"id": "Audio",
+			"name": "Audio",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "plugin",
+			"id": "Mouse",
+			"name": "Mouse",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "plugin",
 			"id": "Sprite",
 			"name": "Sprite",
 			"author": "Scirra",
@@ -17,6 +31,13 @@
 			"type": "plugin",
 			"id": "TiledBg",
 			"name": "Fondo en mosaico",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "plugin",
+			"id": "video",
+			"name": "Vídeo",
 			"author": "Scirra",
 			"bundled": false
 		},
@@ -75,7 +96,17 @@
 			"NubeOscura",
 			"Meta",
 			"ExplosionAve",
-			"ExplosionRoca"
+			"ExplosionRoca",
+			"fondo2",
+			"misionChilecito",
+			"CreditoBoton",
+			"IniciarBton",
+			"pajaro",
+			"Helicptero",
+			"Mouse",
+			"Audio",
+			"Vídeo",
+			"volverAlMenuBtn"
 		],
 		"subfolders": []
 	},
@@ -91,13 +122,17 @@
 			"Nivel 1",
 			"Nivel 2",
 			"Nivel 3",
-			"Nivel 4"
+			"Nivel 4",
+			"Menu Inicio",
+			"Creditos"
 		],
 		"subfolders": []
 	},
 	"eventSheets": {
 		"items": [
-			"Hoja de eventos 1"
+			"Hoja de eventos 1",
+			"EventosMenu",
+			"EventosCreditos"
 		],
 		"subfolders": []
 	},
@@ -107,7 +142,24 @@
 			"subfolders": []
 		},
 		"sound": {
-			"items": [],
+			"items": [
+				{
+					"name": "bichofeo.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 102697380988441,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "boton 2.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 407671127840017,
+					"file-info": {
+						"purpose": "none"
+					}
+				}
+			],
 			"subfolders": []
 		},
 		"music": {
@@ -115,7 +167,16 @@
 			"subfolders": []
 		},
 		"video": {
-			"items": [],
+			"items": [
+				{
+					"name": "AnimCreditos.mp4",
+					"type": "video/mp4",
+					"sid": 836610255942898,
+					"file-info": {
+						"purpose": "none"
+					}
+				}
+			],
 			"subfolders": []
 		},
 		"font": {

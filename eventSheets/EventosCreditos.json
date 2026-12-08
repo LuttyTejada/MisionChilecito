@@ -1,0 +1,105 @@
+{
+	"name": "EventosCreditos",
+	"events": [
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-start-of-layout",
+					"objectClass": "System",
+					"sid": 327030585759962
+				}
+			],
+			"actions": [
+				{
+					"id": "wait",
+					"objectClass": "System",
+					"sid": 481987544971588,
+					"parameters": {
+						"seconds": "5",
+						"use-timescale": true
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "volverAlMenuBtn",
+					"sid": 679515829943637,
+					"parameters": {
+						"visibility": "visible"
+					}
+				}
+			],
+			"sid": 693960600996228
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-object-clicked",
+					"objectClass": "Mouse",
+					"sid": 238908505832888,
+					"parameters": {
+						"mouse-button": "left",
+						"click-type": "clicked",
+						"object-clicked": "volverAlMenuBtn"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "go-to-layout",
+					"objectClass": "System",
+					"sid": 583910386752288,
+					"parameters": {
+						"layout": "Menu Inicio"
+					}
+				},
+				{
+					"id": "play",
+					"objectClass": "Audio",
+					"sid": 282614163583921,
+					"parameters": {
+						"audio-file": {
+							"path": "boton 2"
+						},
+						"loop": "not-looping",
+						"volume": "0",
+						"stereo-pan": "0",
+						"tag-optional": "\"\""
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "volverAlMenuBtn",
+					"sid": 969767891009501,
+					"parameters": {
+						"visibility": "visible"
+					}
+				}
+			],
+			"sid": 148894908641291
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "has-ended",
+					"objectClass": "Vídeo",
+					"sid": 514557026244607
+				}
+			],
+			"actions": [
+				{
+					"id": "go-to-layout",
+					"objectClass": "System",
+					"sid": 224569107976423,
+					"parameters": {
+						"layout": "Menu Inicio"
+					}
+				}
+			],
+			"sid": 993105034993800
+		}
+	],
+	"sid": 179981112759359
+}
