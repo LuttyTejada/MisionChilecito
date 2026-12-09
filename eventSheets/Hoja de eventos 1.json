@@ -358,35 +358,10 @@
 						{
 							"id": "compare-x",
 							"objectClass": "Meta",
-							"sid": 121167463168915,
+							"sid": 321072271567338,
 							"parameters": {
 								"comparison": 3,
 								"x-co-ordinate": "Helicoptero.X"
-							}
-						}
-					],
-					"actions": [
-						{
-							"id": "set-enabled",
-							"objectClass": "Meta",
-							"sid": 696128170714763,
-							"behaviorType": "Bala",
-							"parameters": {
-								"state": "disabled"
-							}
-						}
-					],
-					"sid": 131060583488961
-				},
-				{
-					"eventType": "block",
-					"conditions": [
-						{
-							"id": "is-overlapping-another-object",
-							"objectClass": "Helicoptero",
-							"sid": 789247490856514,
-							"parameters": {
-								"object": "Meta"
 							}
 						},
 						{
@@ -402,6 +377,15 @@
 					],
 					"actions": [
 						{
+							"id": "set-enabled",
+							"objectClass": "Meta",
+							"sid": 416846970010030,
+							"behaviorType": "Bala",
+							"parameters": {
+								"state": "disabled"
+							}
+						},
+						{
 							"id": "go-to-layout-by-name",
 							"objectClass": "System",
 							"sid": 254657344300974,
@@ -411,6 +395,67 @@
 						}
 					],
 					"sid": 655387626756522
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "on-object-clicked",
+							"objectClass": "Mouse",
+							"sid": 957765110906499,
+							"parameters": {
+								"mouse-button": "left",
+								"click-type": "clicked",
+								"object-clicked": "Textocontinuar"
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "add-to-eventvar",
+							"objectClass": "System",
+							"sid": 633215566223919,
+							"parameters": {
+								"variable": "NivelActual",
+								"value": "1"
+							}
+						},
+						{
+							"id": "go-to-layout-by-name",
+							"objectClass": "System",
+							"sid": 342946511330440,
+							"parameters": {
+								"layout": "\"Nivel \" & NivelActual"
+							}
+						}
+					],
+					"sid": 816325266904393
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "on-object-clicked",
+							"objectClass": "Mouse",
+							"sid": 951714668382831,
+							"parameters": {
+								"mouse-button": "left",
+								"click-type": "clicked",
+								"object-clicked": "TextoReiniciar"
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "go-to-layout-by-name",
+							"objectClass": "System",
+							"sid": 118417110305712,
+							"parameters": {
+								"layout": "\"Nivel \" & NivelActual"
+							}
+						}
+					],
+					"sid": 735601597755171
 				}
 			],
 			"sid": 787474075185159
@@ -1169,9 +1214,9 @@
 						{
 							"id": "every-x-seconds",
 							"objectClass": "System",
-							"sid": 678079825562004,
+							"sid": 899152747464189,
 							"parameters": {
-								"interval-seconds": "7"
+								"interval-seconds": "12"
 							}
 						}
 					],
@@ -1179,10 +1224,10 @@
 						{
 							"id": "start-timer",
 							"objectClass": "Helicoptero",
-							"sid": 427556079413164,
+							"sid": 436753233620956,
 							"behaviorType": "Temporizador",
 							"parameters": {
-								"duration": "6",
+								"duration": "5",
 								"type": "once",
 								"tag": "\"Viento\""
 							}
@@ -1259,10 +1304,10 @@
 						{
 							"id": "start-timer",
 							"objectClass": "Helicoptero",
-							"sid": 500932573946328,
+							"sid": 229798513180576,
 							"behaviorType": "Temporizador",
 							"parameters": {
-								"duration": "4",
+								"duration": "3",
 								"type": "once",
 								"tag": "\"CaidaViento\""
 							}
@@ -1406,67 +1451,6 @@
 				}
 			],
 			"sid": 208023840563344
-		},
-		{
-			"eventType": "block",
-			"conditions": [
-				{
-					"id": "on-object-clicked",
-					"objectClass": "Mouse",
-					"sid": 632289273504133,
-					"parameters": {
-						"mouse-button": "left",
-						"click-type": "clicked",
-						"object-clicked": "Textocontinuar"
-					}
-				}
-			],
-			"actions": [
-				{
-					"id": "add-to-eventvar",
-					"objectClass": "System",
-					"sid": 348140933991826,
-					"parameters": {
-						"variable": "NivelActual",
-						"value": "1"
-					}
-				},
-				{
-					"id": "go-to-layout-by-name",
-					"objectClass": "System",
-					"sid": 108690033992268,
-					"parameters": {
-						"layout": "\"Nivel \" & NivelActual"
-					}
-				}
-			],
-			"sid": 428717004386465
-		},
-		{
-			"eventType": "block",
-			"conditions": [
-				{
-					"id": "on-object-clicked",
-					"objectClass": "Mouse",
-					"sid": 136273816891858,
-					"parameters": {
-						"mouse-button": "left",
-						"click-type": "clicked",
-						"object-clicked": "TextoReiniciar"
-					}
-				}
-			],
-			"actions": [
-				{
-					"id": "go-to-layout-by-name",
-					"objectClass": "System",
-					"sid": 749219414189692,
-					"parameters": {
-						"layout": "\"Nivel \" & NivelActual"
-					}
-				}
-			],
-			"sid": 701602881051926
 		}
 	],
 	"sid": 355586319181800
