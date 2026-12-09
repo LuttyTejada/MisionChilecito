@@ -1,0 +1,151 @@
+{
+	"name": "Helicptero",
+	"plugin-id": "Sprite",
+	"sid": 948920003598230,
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"instanceVariables": [],
+	"behaviorTypes": [
+		{
+			"behaviorId": "Bullet",
+			"name": "Bala",
+			"sid": 110524958181603
+		},
+		{
+			"behaviorId": "destroy",
+			"name": "DestruirFuera",
+			"sid": 931016940460973
+		}
+	],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 637,
+						"height": 484,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 2256256,
+						"collisionPoly": {
+							"points": [
+								0.6169544740973313,
+								0.01859504132231405,
+								0.8932496075353218,
+								0.05578512396694215,
+								0.9905808477237049,
+								0.6549586776859504,
+								0.9591836734693877,
+								0.8099173553719008,
+								0.8194662480376766,
+								0.9566115702479339,
+								0.3956043956043956,
+								0.9669421487603306,
+								0.1946624803767661,
+								0.9545454545454546,
+								0.12401883830455258,
+								0.8471074380165289,
+								0.009419152276295133,
+								0.5392561983471075,
+								0.08320251177394035,
+								0.08677685950413223
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					},
+					{
+						"width": 640,
+						"height": 482,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 1951583,
+						"collisionPoly": {
+							"points": [
+								0.5515625,
+								0.01867219917012448,
+								0.8953125,
+								0.05394190871369295,
+								0.9921875,
+								0.6597510373443983,
+								0.95625,
+								0.8195020746887967,
+								0.8171875,
+								0.9626556016597511,
+								0.4203125,
+								0.9730290456431535,
+								0.196875,
+								0.9585062240663901,
+								0.125,
+								0.8485477178423236,
+								0.0125,
+								0.5643153526970954,
+								0.1109375,
+								0.07676348547717843
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					},
+					{
+						"width": 631,
+						"height": 481,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 8356891,
+						"collisionPoly": {
+							"points": [
+								0.5404120443740095,
+								0.018711018711018712,
+								0.8954041204437401,
+								0.05197505197505198,
+								0.993660855784469,
+								0.6673596673596673,
+								0.9635499207606973,
+								0.8108108108108109,
+								0.8415213946117274,
+								0.972972972972973,
+								0.4215530903328051,
+								0.975051975051975,
+								0.18225039619651348,
+								0.9604989604989606,
+								0.11568938193343899,
+								0.8523908523908524,
+								0.00792393026941363,
+								0.5509355509355509,
+								0.09984152139461172,
+								0.07692307692307693
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 297645004298532,
+				"name": "Animation 1",
+				"isLooping": true,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 7
+			}
+		],
+		"subfolders": []
+	}
+}

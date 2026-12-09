@@ -1,0 +1,272 @@
+{
+	"name": "EventosMenu",
+	"events": [
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-object-clicked",
+					"objectClass": "Mouse",
+					"sid": 458157979434685,
+					"parameters": {
+						"mouse-button": "left",
+						"click-type": "clicked",
+						"object-clicked": "IniciarBton"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "go-to-layout",
+					"objectClass": "System",
+					"sid": 594157328277730,
+					"parameters": {
+						"layout": "Nivel 1"
+					}
+				},
+				{
+					"id": "play",
+					"objectClass": "Audio",
+					"sid": 823794527699034,
+					"parameters": {
+						"audio-file": {
+							"path": "boton 2"
+						},
+						"loop": "not-looping",
+						"volume": "0",
+						"stereo-pan": "0",
+						"tag-optional": "\"\""
+					}
+				}
+			],
+			"sid": 515261133217128
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "cursor-is-over-object",
+					"objectClass": "Mouse",
+					"sid": 109980776284960,
+					"parameters": {
+						"object": "IniciarBton"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "set-size",
+					"objectClass": "IniciarBton",
+					"sid": 300612863742592,
+					"parameters": {
+						"width": "520.015372",
+						"height": "160.504611"
+					}
+				}
+			],
+			"sid": 946893470087034
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "else",
+					"objectClass": "System",
+					"sid": 186213768583924
+				}
+			],
+			"actions": [
+				{
+					"id": "set-size",
+					"objectClass": "IniciarBton",
+					"sid": 607563179799168,
+					"parameters": {
+						"width": "515.015372 ",
+						"height": "154.504611"
+					}
+				}
+			],
+			"sid": 490588899430250,
+			"children": [
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "on-object-clicked",
+							"objectClass": "Mouse",
+							"sid": 473911900033950,
+							"parameters": {
+								"mouse-button": "left",
+								"click-type": "clicked",
+								"object-clicked": "CreditoBoton"
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "go-to-layout",
+							"objectClass": "System",
+							"sid": 400496724698618,
+							"parameters": {
+								"layout": "Creditos"
+							}
+						},
+						{
+							"id": "play",
+							"objectClass": "Audio",
+							"sid": 439180964028348,
+							"parameters": {
+								"audio-file": {
+									"path": "boton 2"
+								},
+								"loop": "not-looping",
+								"volume": "0",
+								"stereo-pan": "0",
+								"tag-optional": "\"\""
+							}
+						}
+					],
+					"sid": 707392700246707
+				}
+			]
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "cursor-is-over-object",
+					"objectClass": "Mouse",
+					"sid": 843190342901298,
+					"parameters": {
+						"object": "CreditoBoton"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "set-size",
+					"objectClass": "CreditoBoton",
+					"sid": 187875602572421,
+					"parameters": {
+						"width": "430.535373  ",
+						"height": "130.160612"
+					}
+				}
+			],
+			"sid": 724926104716994
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "else",
+					"objectClass": "System",
+					"sid": 277374014042006
+				}
+			],
+			"actions": [
+				{
+					"id": "set-size",
+					"objectClass": "CreditoBoton",
+					"sid": 660018766109968,
+					"parameters": {
+						"width": "420.535373",
+						"height": "126.160612"
+					}
+				}
+			],
+			"sid": 636553363368999
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "every-x-seconds",
+					"objectClass": "System",
+					"sid": 244823364244842,
+					"parameters": {
+						"interval-seconds": "random(4, 8)"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "create-object",
+					"objectClass": "System",
+					"sid": 505049073416277,
+					"parameters": {
+						"object-to-create": "pajaro",
+						"layer": "0",
+						"x": "50",
+						"y": "random(100, 400)",
+						"create-hierarchy": false,
+						"template-name": "\"\""
+					}
+				}
+			],
+			"sid": 418572255987463
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "every-x-seconds",
+					"objectClass": "System",
+					"sid": 249454695477793,
+					"parameters": {
+						"interval-seconds": "random(8, 15)"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "create-object",
+					"objectClass": "System",
+					"sid": 567017673281227,
+					"parameters": {
+						"object-to-create": "Helicptero",
+						"layer": "0",
+						"x": "50",
+						"y": "random(100, 300)",
+						"create-hierarchy": false,
+						"template-name": "\"\""
+					}
+				}
+			],
+			"sid": 830125245694216
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-object-clicked",
+					"objectClass": "Mouse",
+					"sid": 380620124534510,
+					"parameters": {
+						"mouse-button": "left",
+						"click-type": "clicked",
+						"object-clicked": "pajaro"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "play",
+					"objectClass": "Audio",
+					"sid": 424114819528240,
+					"parameters": {
+						"audio-file": {
+							"path": "bichofeo"
+						},
+						"loop": "not-looping",
+						"volume": "0",
+						"stereo-pan": "0",
+						"tag-optional": "\"\""
+					}
+				}
+			],
+			"sid": 727691399295437
+		}
+	],
+	"sid": 766819823820127
+}

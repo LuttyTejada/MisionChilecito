@@ -1,0 +1,117 @@
+{
+	"name": "pajaro",
+	"plugin-id": "Sprite",
+	"sid": 357109200267919,
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"instanceVariables": [],
+	"behaviorTypes": [
+		{
+			"behaviorId": "destroy",
+			"name": "DestruirFuera",
+			"sid": 742457873684294
+		},
+		{
+			"behaviorId": "Bullet",
+			"name": "Bala",
+			"sid": 520945468439006
+		}
+	],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 181,
+						"height": 123,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 3753535,
+						"collisionPoly": {
+							"points": [
+								0.8895027624309393,
+								0.34959349593495936,
+								0.9226519337016574,
+								0.3739837398373984,
+								0.9613259668508287,
+								0.46341463414634143,
+								0.9723756906077348,
+								0.5284552845528455,
+								0.5966850828729282,
+								1,
+								0.49723756906077343,
+								0.943089430894309,
+								0.24861878453038677,
+								0.7073170731707317,
+								0.06629834254143652,
+								0.3902439024390244,
+								0.05524861878453036,
+								0.3414634146341464,
+								0.7348066298342542,
+								0.2764227642276422
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					},
+					{
+						"width": 179,
+						"height": 127,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 8995581,
+						"collisionPoly": {
+							"points": [
+								0.888268156424581,
+								0.33858267716535434,
+								0.9273743016759777,
+								0.3858267716535433,
+								0.9441340782122905,
+								0.4330708661417323,
+								0.9553072625698324,
+								0.5039370078740157,
+								0.9553072625698324,
+								0.5511811023622047,
+								0.7094972067039106,
+								0.7401574803149606,
+								0.6480446927374302,
+								0.7716535433070866,
+								0.5139664804469274,
+								0.7795275590551181,
+								0.25698324022346364,
+								0.7165354330708661,
+								0.05586592178770955,
+								0.3700787401574803,
+								0.04469273743016755,
+								0.3228346456692913,
+								0.3128491620111732,
+								0.11811023622047244
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 378494945146488,
+				"name": "Animation 1",
+				"isLooping": true,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 6
+			}
+		],
+		"subfolders": []
+	}
+}
