@@ -1,0 +1,56 @@
+{
+	"name": "TextoGanaste",
+	"plugin-id": "Sprite",
+	"sid": 235939978153295,
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"instanceVariables": [],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 1925,
+						"height": 425,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 2309268,
+						"collisionPoly": {
+							"points": [
+								0.44883116883116886,
+								0.20470588235294118,
+								0.9683116883116883,
+								0.2752941176470588,
+								0.9454545454545454,
+								0.8729411764705882,
+								0.034805194805194804,
+								0.8988235294117647,
+								0.05974025974025974,
+								0.29411764705882354,
+								0.15428571428571428,
+								0.2188235294117647
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 913933544547335,
+				"name": "Animation 1",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 5
+			}
+		],
+		"subfolders": []
+	}
+}

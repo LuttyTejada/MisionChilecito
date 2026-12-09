@@ -8,6 +8,20 @@
 	"usedAddons": [
 		{
 			"type": "plugin",
+			"id": "Keyboard",
+			"name": "Teclado",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "plugin",
+			"id": "Mouse",
+			"name": "Mouse",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "plugin",
 			"id": "Sprite",
 			"name": "Sprite",
 			"author": "Scirra",
@@ -75,7 +89,29 @@
 			"NubeOscura",
 			"Meta",
 			"ExplosionAve",
-			"ExplosionRoca"
+			"ExplosionRoca",
+			"Fondo3Miranda",
+			"FondoContinuar",
+			"BotonContinuar",
+			"Textocontinuar",
+			"TextoNivCompletado",
+			"HelicopteroGif",
+			"FondoGameOver",
+			"BotonReiniciar",
+			"TextoReiniciar",
+			"TextoGameOver",
+			"Fuego",
+			"Mouse",
+			"Viento",
+			"Teclado",
+			"botonmenu",
+			"Textomenu",
+			"confeti",
+			"botonmenugameover",
+			"Fondofinal",
+			"HelicopteroFinal",
+			"BotonMenuFinal",
+			"TextoGanaste"
 		],
 		"subfolders": []
 	},
@@ -91,7 +127,10 @@
 			"Nivel 1",
 			"Nivel 2",
 			"Nivel 3",
-			"Nivel 4"
+			"Nivel 4",
+			"Continuar",
+			"GameOver",
+			"Final"
 		],
 		"subfolders": []
 	},

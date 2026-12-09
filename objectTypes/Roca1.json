@@ -93,6 +93,45 @@
 				"repeatCount": 1,
 				"repeatTo": 0,
 				"speed": 5
+			},
+			{
+				"frames": [
+					{
+						"width": 1094,
+						"height": 624,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 3073701,
+						"collisionPoly": {
+							"points": [
+								0.40219378427787933,
+								0.9663461538461539,
+								0.24040219378427785,
+								0.6971153846153846,
+								0.05758683729433267,
+								0,
+								0.9680073126142597,
+								0,
+								0.5246800731261426,
+								0.9407051282051282
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 467453935990510,
+				"name": "Roca nivel 3",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 5
 			}
 		],
 		"subfolders": []

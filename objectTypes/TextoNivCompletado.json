@@ -1,0 +1,56 @@
+{
+	"name": "TextoNivCompletado",
+	"plugin-id": "Sprite",
+	"sid": 905649292980715,
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"instanceVariables": [],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 1905,
+						"height": 221,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 8591415,
+						"collisionPoly": {
+							"points": [
+								0.5275590551181102,
+								0.15384615384615385,
+								0.9611548556430446,
+								0.832579185520362,
+								0.34698162729658794,
+								0.8733031674208145,
+								0.013648293963254593,
+								0.7873303167420814,
+								0.02099737532808399,
+								0.248868778280543,
+								0.06929133858267716,
+								0.19909502262443438
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 779559089145654,
+				"name": "Animation 1",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 5
+			}
+		],
+		"subfolders": []
+	}
+}

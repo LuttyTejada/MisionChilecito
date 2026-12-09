@@ -1,0 +1,56 @@
+{
+	"name": "TextoReiniciar",
+	"plugin-id": "Sprite",
+	"sid": 433646280889305,
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"instanceVariables": [],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 1757,
+						"height": 281,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 3254138,
+						"collisionPoly": {
+							"points": [
+								0.5885031303357997,
+								0.13167259786476868,
+								0.9658508821855435,
+								0.29537366548042704,
+								0.960728514513375,
+								0.7686832740213523,
+								0.5873648264086511,
+								0.8362989323843416,
+								0.025611838360842343,
+								0.7473309608540926,
+								0.06317586795674444,
+								0.17437722419928825
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 617614737599693,
+				"name": "Animation 1",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 5
+			}
+		],
+		"subfolders": []
+	}
+}

@@ -1,0 +1,54 @@
+{
+	"name": "TextoGameOver",
+	"plugin-id": "Sprite",
+	"sid": 596909516870010,
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"instanceVariables": [],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 1601,
+						"height": 377,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 3531558,
+						"collisionPoly": {
+							"points": [
+								0.11680199875078076,
+								0.11936339522546419,
+								0.9831355402873204,
+								0.1989389920424403,
+								0.9544034978138664,
+								0.8143236074270557,
+								0.0024984384759525295,
+								0.8408488063660478,
+								0.0231105559025609,
+								0.246684350132626
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 848365898270792,
+				"name": "Animation 1",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 5
+			}
+		],
+		"subfolders": []
+	}
+}

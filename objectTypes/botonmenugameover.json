@@ -1,0 +1,52 @@
+{
+	"name": "botonmenugameover",
+	"plugin-id": "Sprite",
+	"sid": 561269336078359,
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"instanceVariables": [],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 1253,
+						"height": 337,
+						"originX": 0.49960095770151636,
+						"originY": 0.5222551928783383,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 2962508,
+						"collisionPoly": {
+							"points": [
+								0.052673583399840386,
+								0.13056379821958458,
+								0.9968076616121309,
+								0.3086053412462908,
+								0.9417398244213887,
+								0.9109792284866469,
+								0.0015961691939345571,
+								0.7299703264094959
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 419244895239780,
+				"name": "Animation 1",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 5
+			}
+		],
+		"subfolders": []
+	}
+}

@@ -76,6 +76,14 @@
 					"parameters": {
 						"x": "Self.X - VelocidadScroll * dt + (Self.X - VelocidadScroll * dt <= -Self.Width/2 ? Self.Width/2 : 0)"
 					}
+				},
+				{
+					"id": "set-x",
+					"objectClass": "Fondo3Miranda",
+					"sid": 746531708289449,
+					"parameters": {
+						"x": "Self.X - VelocidadScroll * dt + (Self.X - VelocidadScroll * dt <= -Self.Width/2 ? Self.Width/2 : 0)"
+					}
 				}
 			],
 			"sid": 957777648495989
@@ -335,9 +343,9 @@
 						{
 							"id": "set-animation",
 							"objectClass": "Meta",
-							"sid": 612757619548367,
+							"sid": 583934136636763,
 							"parameters": {
-								"animation": "LayoutName = \"Nivel 2\" ? \"Nivel2\" : \"Nivel1\"",
+								"animation": "LayoutName = \"Nivel 2\" ? \"Nivel2\" : (LayoutName = \"Nivel 3\" ? \"Nivel3\" : (LayoutName = \"Nivel 4\" ? \"Nivel4\" : \"Nivel1\"))",
 								"from": "beginning"
 							}
 						}
@@ -394,20 +402,11 @@
 					],
 					"actions": [
 						{
-							"id": "add-to-eventvar",
-							"objectClass": "System",
-							"sid": 528351885452392,
-							"parameters": {
-								"variable": "NivelActual",
-								"value": "1"
-							}
-						},
-						{
 							"id": "go-to-layout-by-name",
 							"objectClass": "System",
-							"sid": 201891451718368,
+							"sid": 254657344300974,
 							"parameters": {
-								"layout": "\"Nivel \" & NivelActual"
+								"layout": "LayoutName = \"Nivel 4\" ? \"Final\" : \"Continuar\""
 							}
 						}
 					],
@@ -499,9 +498,12 @@
 							}
 						},
 						{
-							"id": "restart-layout",
+							"id": "go-to-layout-by-name",
 							"objectClass": "System",
-							"sid": 525984653381026
+							"sid": 687473571849643,
+							"parameters": {
+								"layout": "\"GameOver\""
+							}
 						}
 					],
 					"sid": 226016650495031
@@ -577,9 +579,12 @@
 							}
 						},
 						{
-							"id": "restart-layout",
+							"id": "go-to-layout-by-name",
 							"objectClass": "System",
-							"sid": 482617696536884
+							"sid": 443241474077814,
+							"parameters": {
+								"layout": "\"GameOver\""
+							}
 						}
 					],
 					"sid": 865370399071255
@@ -655,9 +660,12 @@
 							}
 						},
 						{
-							"id": "restart-layout",
+							"id": "go-to-layout-by-name",
 							"objectClass": "System",
-							"sid": 621938008144755
+							"sid": 951965439920767,
+							"parameters": {
+								"layout": "\"GameOver\""
+							}
 						}
 					],
 					"sid": 329974247888114
@@ -682,18 +690,48 @@
 								"comparison": 2,
 								"second-value": "DuracionNivel"
 							}
+						},
+						{
+							"id": "compare-two-values",
+							"objectClass": "System",
+							"sid": 223491657571122,
+							"parameters": {
+								"first-value": "LayoutName",
+								"comparison": 1,
+								"second-value": "\"Continuar\""
+							}
+						},
+						{
+							"id": "compare-two-values",
+							"objectClass": "System",
+							"sid": 488818055526926,
+							"parameters": {
+								"first-value": "LayoutName",
+								"comparison": 1,
+								"second-value": "\"GameOver\""
+							}
+						},
+						{
+							"id": "compare-two-values",
+							"objectClass": "System",
+							"sid": 944110744115209,
+							"parameters": {
+								"first-value": "LayoutName",
+								"comparison": 1,
+								"second-value": "\"Final\""
+							}
 						}
 					],
 					"actions": [
 						{
 							"id": "create-object",
 							"objectClass": "System",
-							"sid": 643937586310860,
+							"sid": 734341953745344,
 							"parameters": {
 								"object-to-create": "Ave",
 								"layer": "0",
 								"x": "2000",
-								"y": "random(150, 410)",
+								"y": "LayoutName = \"Nivel 3\" ? random(150, 860) : random(150, 410)",
 								"create-hierarchy": false,
 								"template-name": "\"\""
 							}
@@ -721,6 +759,46 @@
 								"comparison": 2,
 								"second-value": "DuracionNivel"
 							}
+						},
+						{
+							"id": "compare-two-values",
+							"objectClass": "System",
+							"sid": 759228035792358,
+							"parameters": {
+								"first-value": "LayoutName",
+								"comparison": 1,
+								"second-value": "\"Continuar\""
+							}
+						},
+						{
+							"id": "compare-two-values",
+							"objectClass": "System",
+							"sid": 901361169155065,
+							"parameters": {
+								"first-value": "LayoutName",
+								"comparison": 1,
+								"second-value": "\"GameOver\""
+							}
+						},
+						{
+							"id": "compare-two-values",
+							"objectClass": "System",
+							"sid": 753474484109719,
+							"parameters": {
+								"first-value": "LayoutName",
+								"comparison": 1,
+								"second-value": "\"Nivel 3\""
+							}
+						},
+						{
+							"id": "compare-two-values",
+							"objectClass": "System",
+							"sid": 129729594720014,
+							"parameters": {
+								"first-value": "LayoutName",
+								"comparison": 1,
+								"second-value": "\"Final\""
+							}
 						}
 					],
 					"actions": [
@@ -740,9 +818,9 @@
 						{
 							"id": "set-animation",
 							"objectClass": "Roca1",
-							"sid": 641117812995421,
+							"sid": 514992675338992,
 							"parameters": {
-								"animation": "LayoutName = \"Nivel 2\" ? \"roca nivel 2\" : \"Animation 1\"",
+								"animation": "LayoutName = \"Nivel 2\" ? \"roca nivel 2\" : (LayoutName = \"Nivel 3\" ? \"roca nivel 3\" : \"Animation 1\")",
 								"from": "beginning"
 							}
 						}
@@ -769,6 +847,46 @@
 								"comparison": 2,
 								"second-value": "DuracionNivel"
 							}
+						},
+						{
+							"id": "compare-two-values",
+							"objectClass": "System",
+							"sid": 726607149162647,
+							"parameters": {
+								"first-value": "LayoutName",
+								"comparison": 1,
+								"second-value": "\"Continuar\""
+							}
+						},
+						{
+							"id": "compare-two-values",
+							"objectClass": "System",
+							"sid": 380214262806578,
+							"parameters": {
+								"first-value": "LayoutName",
+								"comparison": 1,
+								"second-value": "\"GameOver\""
+							}
+						},
+						{
+							"id": "compare-two-values",
+							"objectClass": "System",
+							"sid": 567377758794940,
+							"parameters": {
+								"first-value": "LayoutName",
+								"comparison": 1,
+								"second-value": "\"Nivel 3\""
+							}
+						},
+						{
+							"id": "compare-two-values",
+							"objectClass": "System",
+							"sid": 347067885096179,
+							"parameters": {
+								"first-value": "LayoutName",
+								"comparison": 1,
+								"second-value": "\"Final\""
+							}
 						}
 					],
 					"actions": [
@@ -788,9 +906,9 @@
 						{
 							"id": "set-animation",
 							"objectClass": "Roca2",
-							"sid": 166496876334903,
+							"sid": 462822412063959,
 							"parameters": {
-								"animation": "LayoutName = \"Nivel 2\" ? \"roca nivel 2\" : \"Animation 1\"",
+								"animation": "LayoutName = \"Nivel 2\" ? \"roca nivel 2\" : (LayoutName = \"Nivel 3\" ? \"roca nivel 3\" : \"Animation 1\")",
 								"from": "beginning"
 							}
 						}
@@ -811,11 +929,11 @@
 						{
 							"id": "compare-two-values",
 							"objectClass": "System",
-							"sid": 844807110255389,
+							"sid": 444795553927871,
 							"parameters": {
-								"first-value": "\tLayoutName",
+								"first-value": "(LayoutName = \"Nivel 2\") | (LayoutName = \"Nivel 3\")",
 								"comparison": 0,
-								"second-value": "\"Nivel 2\""
+								"second-value": "1"
 							}
 						},
 						{
@@ -850,6 +968,15 @@
 							"behaviorType": "Bala",
 							"parameters": {
 								"angle": "180"
+							}
+						},
+						{
+							"id": "set-animation",
+							"objectClass": "NubeOscura",
+							"sid": 297971781400749,
+							"parameters": {
+								"animation": "LayoutName = \"Nivel 3\" ? \"Nubes2\" : \"Animation 1\"",
+								"from": "beginning"
 							}
 						}
 					],
@@ -905,7 +1032,92 @@
 							}
 						}
 					],
-					"sid": 302063640919412
+					"sid": 302063640919412,
+					"children": [
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "compare-two-values",
+									"objectClass": "System",
+									"sid": 743887037336600,
+									"parameters": {
+										"first-value": "LayoutName",
+										"comparison": 0,
+										"second-value": "\"Nivel 3\""
+									}
+								}
+							],
+							"actions": [
+								{
+									"id": "create-object",
+									"objectClass": "System",
+									"sid": 926230014579273,
+									"parameters": {
+										"object-to-create": "ExplosionRoca",
+										"layer": "0",
+										"x": "Helicoptero.X",
+										"y": "Helicoptero.Y",
+										"create-hierarchy": false,
+										"template-name": "\"\""
+									}
+								},
+								{
+									"id": "set-enabled",
+									"objectClass": "NubeOscura",
+									"sid": 402296389891532,
+									"behaviorType": "Bala",
+									"parameters": {
+										"state": "disabled"
+									}
+								},
+								{
+									"id": "create-object",
+									"objectClass": "System",
+									"sid": 980210681521292,
+									"parameters": {
+										"object-to-create": "ExplosionAve",
+										"layer": "0",
+										"x": "NubeOscura.X",
+										"y": "NubeOscura.Y",
+										"create-hierarchy": false,
+										"template-name": "\"\""
+									}
+								},
+								{
+									"id": "destroy",
+									"objectClass": "NubeOscura",
+									"sid": 161121199387088
+								},
+								{
+									"id": "set-visible",
+									"objectClass": "Helicoptero",
+									"sid": 380787285311950,
+									"parameters": {
+										"visibility": "invisible"
+									}
+								},
+								{
+									"id": "wait",
+									"objectClass": "System",
+									"sid": 174836196527988,
+									"parameters": {
+										"seconds": "0.5",
+										"use-timescale": true
+									}
+								},
+								{
+									"id": "go-to-layout-by-name",
+									"objectClass": "System",
+									"sid": 438407514472807,
+									"parameters": {
+										"layout": "\"GameOver\""
+									}
+								}
+							],
+							"sid": 612994956318505
+						}
+					]
 				},
 				{
 					"eventType": "block",
@@ -940,9 +1152,321 @@
 						}
 					],
 					"sid": 696959164343026
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "compare-two-values",
+							"objectClass": "System",
+							"sid": 397039540173932,
+							"parameters": {
+								"first-value": "LayoutName",
+								"comparison": 0,
+								"second-value": "\"Nivel 3\""
+							}
+						},
+						{
+							"id": "every-x-seconds",
+							"objectClass": "System",
+							"sid": 678079825562004,
+							"parameters": {
+								"interval-seconds": "7"
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "start-timer",
+							"objectClass": "Helicoptero",
+							"sid": 427556079413164,
+							"behaviorType": "Temporizador",
+							"parameters": {
+								"duration": "6",
+								"type": "once",
+								"tag": "\"Viento\""
+							}
+						},
+						{
+							"id": "set-visible",
+							"objectClass": "Viento",
+							"sid": 801803056108351,
+							"parameters": {
+								"visibility": "visible"
+							}
+						},
+						{
+							"id": "set-position",
+							"objectClass": "Viento",
+							"sid": 330859905253535,
+							"parameters": {
+								"x": "Helicoptero.X + 1350",
+								"y": "random(150, 420)"
+							}
+						},
+						{
+							"id": "set-enabled",
+							"objectClass": "Viento",
+							"sid": 987934745862040,
+							"behaviorType": "Bala",
+							"parameters": {
+								"state": "enabled"
+							}
+						},
+						{
+							"id": "set-angle",
+							"objectClass": "Viento",
+							"sid": 603639516193734,
+							"parameters": {
+								"angle": "180"
+							}
+						},
+						{
+							"id": "set-speed",
+							"objectClass": "Viento",
+							"sid": 843206644136806,
+							"behaviorType": "Bala",
+							"parameters": {
+								"speed": "1100"
+							}
+						}
+					],
+					"sid": 212538779828966
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "compare-two-values",
+							"objectClass": "System",
+							"sid": 360778265734352,
+							"parameters": {
+								"first-value": "LayoutName",
+								"comparison": 0,
+								"second-value": "\"Nivel 3\""
+							}
+						},
+						{
+							"id": "is-overlapping-another-object",
+							"objectClass": "Helicoptero",
+							"sid": 578044562116700,
+							"parameters": {
+								"object": "Viento"
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "start-timer",
+							"objectClass": "Helicoptero",
+							"sid": 500932573946328,
+							"behaviorType": "Temporizador",
+							"parameters": {
+								"duration": "4",
+								"type": "once",
+								"tag": "\"CaidaViento\""
+							}
+						}
+					],
+					"sid": 851598553771476
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "compare-two-values",
+							"objectClass": "System",
+							"sid": 633110241969224,
+							"parameters": {
+								"first-value": "LayoutName",
+								"comparison": 0,
+								"second-value": "\"Nivel 3\""
+							}
+						},
+						{
+							"id": "is-timer-running",
+							"objectClass": "Helicoptero",
+							"sid": 858396121704726,
+							"behaviorType": "Temporizador",
+							"parameters": {
+								"tag": "\"CaidaViento\""
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "set-y",
+							"objectClass": "Helicoptero",
+							"sid": 936742231575732,
+							"parameters": {
+								"y": "Helicoptero.Y + 750 * dt"
+							}
+						}
+					],
+					"sid": 541597710921977
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "key-is-down",
+							"objectClass": "Teclado",
+							"sid": 846676924866516,
+							"parameters": {
+								"key": 32
+							}
+						},
+						{
+							"id": "compare-two-values",
+							"objectClass": "System",
+							"sid": 296312862124609,
+							"parameters": {
+								"first-value": "LayoutName",
+								"comparison": 0,
+								"second-value": "\"Nivel 3\""
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "set-y",
+							"objectClass": "Helicoptero",
+							"sid": 401559952260732,
+							"parameters": {
+								"y": "Helicoptero.Y - 1500 * dt"
+							}
+						}
+					],
+					"sid": 668488142731562
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "compare-two-values",
+							"objectClass": "System",
+							"sid": 574301347605792,
+							"parameters": {
+								"first-value": "LayoutName",
+								"comparison": 0,
+								"second-value": "\"Nivel 3\""
+							}
+						},
+						{
+							"id": "compare-y",
+							"objectClass": "Helicoptero",
+							"sid": 917225766986572,
+							"parameters": {
+								"comparison": 4,
+								"y-co-ordinate": "945"
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "create-object",
+							"objectClass": "System",
+							"sid": 585671048117301,
+							"parameters": {
+								"object-to-create": "ExplosionRoca",
+								"layer": "\"Nivel3\"",
+								"x": "Helicoptero.X",
+								"y": "Helicoptero.Y",
+								"create-hierarchy": false,
+								"template-name": "\"\""
+							}
+						},
+						{
+							"id": "set-visible",
+							"objectClass": "Helicoptero",
+							"sid": 508682069107961,
+							"parameters": {
+								"visibility": "invisible"
+							}
+						},
+						{
+							"id": "wait",
+							"objectClass": "System",
+							"sid": 636142792280096,
+							"parameters": {
+								"seconds": "0.5",
+								"use-timescale": true
+							}
+						},
+						{
+							"id": "go-to-layout",
+							"objectClass": "System",
+							"sid": 959830881688989,
+							"parameters": {
+								"layout": "GameOver"
+							}
+						}
+					],
+					"sid": 982953662753620
 				}
 			],
 			"sid": 208023840563344
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-object-clicked",
+					"objectClass": "Mouse",
+					"sid": 632289273504133,
+					"parameters": {
+						"mouse-button": "left",
+						"click-type": "clicked",
+						"object-clicked": "Textocontinuar"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "add-to-eventvar",
+					"objectClass": "System",
+					"sid": 348140933991826,
+					"parameters": {
+						"variable": "NivelActual",
+						"value": "1"
+					}
+				},
+				{
+					"id": "go-to-layout-by-name",
+					"objectClass": "System",
+					"sid": 108690033992268,
+					"parameters": {
+						"layout": "\"Nivel \" & NivelActual"
+					}
+				}
+			],
+			"sid": 428717004386465
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-object-clicked",
+					"objectClass": "Mouse",
+					"sid": 136273816891858,
+					"parameters": {
+						"mouse-button": "left",
+						"click-type": "clicked",
+						"object-clicked": "TextoReiniciar"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "go-to-layout-by-name",
+					"objectClass": "System",
+					"sid": 749219414189692,
+					"parameters": {
+						"layout": "\"Nivel \" & NivelActual"
+					}
+				}
+			],
+			"sid": 701602881051926
 		}
 	],
 	"sid": 355586319181800
