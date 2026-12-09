@@ -157,33 +157,6 @@
 								{
 									"id": "compare-two-values",
 									"objectClass": "System",
-									"sid": 961093171814874,
-									"parameters": {
-										"first-value": "LayoutName",
-										"comparison": 0,
-										"second-value": "\"Nivel 1\""
-									}
-								}
-							],
-							"actions": [
-								{
-									"id": "set-eventvar-value",
-									"objectClass": "System",
-									"sid": 742567253941705,
-									"parameters": {
-										"variable": "NivelActual",
-										"value": "1"
-									}
-								}
-							],
-							"sid": 513193324567868
-						},
-						{
-							"eventType": "block",
-							"conditions": [
-								{
-									"id": "compare-two-values",
-									"objectClass": "System",
 									"sid": 636685640748079,
 									"parameters": {
 										"first-value": "LayoutName",
