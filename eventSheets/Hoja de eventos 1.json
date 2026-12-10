@@ -15,7 +15,7 @@
 			"eventType": "variable",
 			"name": "NivelActual",
 			"type": "number",
-			"initialValue": "1",
+			"initialValue": "0",
 			"comment": "",
 			"isStatic": false,
 			"isConstant": false,
@@ -149,117 +149,7 @@
 							}
 						}
 					],
-					"sid": 804291304565943,
-					"children": [
-						{
-							"eventType": "block",
-							"conditions": [
-								{
-									"id": "compare-two-values",
-									"objectClass": "System",
-									"sid": 961093171814874,
-									"parameters": {
-										"first-value": "LayoutName",
-										"comparison": 0,
-										"second-value": "\"Nivel 1\""
-									}
-								}
-							],
-							"actions": [
-								{
-									"id": "set-eventvar-value",
-									"objectClass": "System",
-									"sid": 742567253941705,
-									"parameters": {
-										"variable": "NivelActual",
-										"value": "1"
-									}
-								}
-							],
-							"sid": 513193324567868
-						},
-						{
-							"eventType": "block",
-							"conditions": [
-								{
-									"id": "compare-two-values",
-									"objectClass": "System",
-									"sid": 636685640748079,
-									"parameters": {
-										"first-value": "LayoutName",
-										"comparison": 0,
-										"second-value": "\"Nivel 2\""
-									}
-								}
-							],
-							"actions": [
-								{
-									"id": "set-eventvar-value",
-									"objectClass": "System",
-									"sid": 814558406044083,
-									"parameters": {
-										"variable": "NivelActual",
-										"value": "2"
-									}
-								}
-							],
-							"sid": 849068977012147
-						},
-						{
-							"eventType": "block",
-							"conditions": [
-								{
-									"id": "compare-two-values",
-									"objectClass": "System",
-									"sid": 261657236981177,
-									"parameters": {
-										"first-value": "LayoutName",
-										"comparison": 0,
-										"second-value": "\"Nivel 3\""
-									}
-								}
-							],
-							"actions": [
-								{
-									"id": "set-eventvar-value",
-									"objectClass": "System",
-									"sid": 784802318220277,
-									"parameters": {
-										"variable": "NivelActual",
-										"value": "3"
-									}
-								}
-							],
-							"sid": 661656051887318
-						},
-						{
-							"eventType": "block",
-							"conditions": [
-								{
-									"id": "compare-two-values",
-									"objectClass": "System",
-									"sid": 949870715370823,
-									"parameters": {
-										"first-value": "LayoutName",
-										"comparison": 0,
-										"second-value": "\"Nivel 4\""
-									}
-								}
-							],
-							"actions": [
-								{
-									"id": "set-eventvar-value",
-									"objectClass": "System",
-									"sid": 427065857302598,
-									"parameters": {
-										"variable": "NivelActual",
-										"value": "4"
-									}
-								}
-							],
-							"sid": 976083169923070
-						}
-					]
+					"sid": 804291304565943
 				},
 				{
 					"eventType": "block",
@@ -1383,71 +1273,6 @@
 						}
 					],
 					"sid": 668488142731562
-				},
-				{
-					"eventType": "block",
-					"conditions": [
-						{
-							"id": "compare-two-values",
-							"objectClass": "System",
-							"sid": 574301347605792,
-							"parameters": {
-								"first-value": "LayoutName",
-								"comparison": 0,
-								"second-value": "\"Nivel 3\""
-							}
-						},
-						{
-							"id": "compare-y",
-							"objectClass": "Helicoptero",
-							"sid": 917225766986572,
-							"parameters": {
-								"comparison": 4,
-								"y-co-ordinate": "945"
-							}
-						}
-					],
-					"actions": [
-						{
-							"id": "create-object",
-							"objectClass": "System",
-							"sid": 585671048117301,
-							"parameters": {
-								"object-to-create": "ExplosionRoca",
-								"layer": "\"Nivel3\"",
-								"x": "Helicoptero.X",
-								"y": "Helicoptero.Y",
-								"create-hierarchy": false,
-								"template-name": "\"\""
-							}
-						},
-						{
-							"id": "set-visible",
-							"objectClass": "Helicoptero",
-							"sid": 508682069107961,
-							"parameters": {
-								"visibility": "invisible"
-							}
-						},
-						{
-							"id": "wait",
-							"objectClass": "System",
-							"sid": 636142792280096,
-							"parameters": {
-								"seconds": "0.5",
-								"use-timescale": true
-							}
-						},
-						{
-							"id": "go-to-layout",
-							"objectClass": "System",
-							"sid": 959830881688989,
-							"parameters": {
-								"layout": "GameOver"
-							}
-						}
-					],
-					"sid": 982953662753620
 				}
 			],
 			"sid": 208023840563344
