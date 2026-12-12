@@ -53,6 +53,53 @@
 			"eventType": "block",
 			"conditions": [
 				{
+					"id": "cursor-is-over-object",
+					"objectClass": "Mouse",
+					"sid": 676724760524369,
+					"parameters": {
+						"object": "volverAlMenuBtn"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "set-size",
+					"objectClass": "volverAlMenuBtn",
+					"sid": 921167428848285,
+					"parameters": {
+						"width": "338.52377 ",
+						"height": "106.67387"
+					}
+				}
+			],
+			"sid": 714690648105722
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "else",
+					"objectClass": "System",
+					"sid": 350719053944774
+				}
+			],
+			"actions": [
+				{
+					"id": "set-size",
+					"objectClass": "volverAlMenuBtn",
+					"sid": 931591616439786,
+					"parameters": {
+						"width": "335.52377 ",
+						"height": "101.67387"
+					}
+				}
+			],
+			"sid": 611639961801243
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
 					"id": "has-ended",
 					"objectClass": "Vídeo",
 					"sid": 514557026244607

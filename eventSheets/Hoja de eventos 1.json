@@ -236,6 +236,15 @@
 										"variable": "NivelActual",
 										"value": "4"
 									}
+								},
+								{
+									"id": "set-eventvar-value",
+									"objectClass": "System",
+									"sid": 927605191396788,
+									"parameters": {
+										"variable": "DuracionNivel",
+										"value": "45"
+									}
 								}
 							],
 							"sid": 976083169923070
@@ -337,6 +346,114 @@
 					"eventType": "block",
 					"conditions": [
 						{
+							"id": "compare-two-values",
+							"objectClass": "System",
+							"sid": 344099445200808,
+							"parameters": {
+								"first-value": "LayoutName",
+								"comparison": 0,
+								"second-value": "\"Nivel 4\""
+							}
+						},
+						{
+							"id": "compare-two-values",
+							"objectClass": "System",
+							"sid": 463091092825850,
+							"parameters": {
+								"first-value": "TiempoNivel",
+								"comparison": 5,
+								"second-value": "DuracionNivel"
+							}
+						},
+						{
+							"id": "trigger-once-while-true",
+							"objectClass": "System",
+							"sid": 994665895540813
+						}
+					],
+					"actions": [
+						{
+							"id": "set-enabled",
+							"objectClass": "Fin",
+							"sid": 786256604166917,
+							"behaviorType": "Bala",
+							"parameters": {
+								"state": "enabled"
+							}
+						},
+						{
+							"id": "set-angle-of-motion",
+							"objectClass": "Fin",
+							"sid": 570371005908332,
+							"behaviorType": "Bala",
+							"parameters": {
+								"angle": "180"
+							}
+						}
+					],
+					"sid": 375859151264112
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "on-collision-with-another-object",
+							"objectClass": "Helicoptero",
+							"sid": 900899073118306,
+							"parameters": {
+								"object": "Fin"
+							}
+						},
+						{
+							"id": "compare-two-values",
+							"objectClass": "System",
+							"sid": 872247461104186,
+							"parameters": {
+								"first-value": "LayoutName",
+								"comparison": 0,
+								"second-value": "\"Nivel 4\""
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "set-enabled",
+							"objectClass": "Fin",
+							"sid": 985094561170286,
+							"behaviorType": "Bala",
+							"parameters": {
+								"state": "disabled"
+							}
+						},
+						{
+							"id": "go-to-layout-by-name",
+							"objectClass": "System",
+							"sid": 720830630294588,
+							"parameters": {
+								"layout": "\"Final\""
+							}
+						},
+						{
+							"id": "play",
+							"objectClass": "Audio",
+							"sid": 683453436304776,
+							"parameters": {
+								"audio-file": {
+									"path": "ganar"
+								},
+								"loop": "not-looping",
+								"volume": "0",
+								"stereo-pan": "0",
+								"tag-optional": "\"\""
+							}
+						}
+					],
+					"sid": 439567882114152
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
 							"id": "compare-x",
 							"objectClass": "Meta",
 							"sid": 321072271567338,
@@ -353,6 +470,16 @@
 								"variable": "MetaActivada",
 								"comparison": 0,
 								"value": "1"
+							}
+						},
+						{
+							"id": "compare-two-values",
+							"objectClass": "System",
+							"sid": 283974066153463,
+							"parameters": {
+								"first-value": "LayoutName",
+								"comparison": 1,
+								"second-value": "\"Nivel 4\""
 							}
 						}
 					],
@@ -430,6 +557,53 @@
 					"eventType": "block",
 					"conditions": [
 						{
+							"id": "cursor-is-over-object",
+							"objectClass": "Mouse",
+							"sid": 525692165370462,
+							"parameters": {
+								"object": "botonSIGUIENTENIVEL"
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "set-size",
+							"objectClass": "botonSIGUIENTENIVEL",
+							"sid": 660896357262278,
+							"parameters": {
+								"width": "610.643293 ",
+								"height": "156.623845"
+							}
+						}
+					],
+					"sid": 555723859512096
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "else",
+							"objectClass": "System",
+							"sid": 775418103253666
+						}
+					],
+					"actions": [
+						{
+							"id": "set-size",
+							"objectClass": "botonSIGUIENTENIVEL",
+							"sid": 335280166411097,
+							"parameters": {
+								"width": "608.643293 ",
+								"height": "150.623845"
+							}
+						}
+					],
+					"sid": 470708419949323
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
 							"id": "on-object-clicked",
 							"objectClass": "Mouse",
 							"sid": 771809536582232,
@@ -465,53 +639,6 @@
 						}
 					],
 					"sid": 621004530088384
-				},
-				{
-					"eventType": "block",
-					"conditions": [
-						{
-							"id": "cursor-is-over-object",
-							"objectClass": "Mouse",
-							"sid": 959840423478601,
-							"parameters": {
-								"object": "botonSIGUIENTENIVEL"
-							}
-						}
-					],
-					"actions": [
-						{
-							"id": "set-size",
-							"objectClass": "botonSIGUIENTENIVEL",
-							"sid": 309963627853020,
-							"parameters": {
-								"width": "610.643293 ",
-								"height": "156.623845"
-							}
-						}
-					],
-					"sid": 406025627667462
-				},
-				{
-					"eventType": "block",
-					"conditions": [
-						{
-							"id": "else",
-							"objectClass": "System",
-							"sid": 466603184949272
-						}
-					],
-					"actions": [
-						{
-							"id": "set-size",
-							"objectClass": "botonSIGUIENTENIVEL",
-							"sid": 983500916236777,
-							"parameters": {
-								"width": "608.643293 ",
-								"height": "150.623845"
-							}
-						}
-					],
-					"sid": 554259747321941
 				},
 				{
 					"eventType": "block",
@@ -604,6 +731,53 @@
 					"eventType": "block",
 					"conditions": [
 						{
+							"id": "cursor-is-over-object",
+							"objectClass": "Mouse",
+							"sid": 122038633511629,
+							"parameters": {
+								"object": "botonReiniciarRojo"
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "set-size",
+							"objectClass": "botonReiniciarRojo",
+							"sid": 557110749574548,
+							"parameters": {
+								"width": "642.643293",
+								"height": "160.623845"
+							}
+						}
+					],
+					"sid": 139817548236637
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "else",
+							"objectClass": "System",
+							"sid": 158363138276951
+						}
+					],
+					"actions": [
+						{
+							"id": "set-size",
+							"objectClass": "botonReiniciarRojo",
+							"sid": 987296987517604,
+							"parameters": {
+								"width": "632.740899 ",
+								"height": "156.587394"
+							}
+						}
+					],
+					"sid": 508827777888130
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
 							"id": "on-object-clicked",
 							"objectClass": "Mouse",
 							"sid": 970602234808321,
@@ -639,53 +813,6 @@
 						}
 					],
 					"sid": 729779326913265
-				},
-				{
-					"eventType": "block",
-					"conditions": [
-						{
-							"id": "cursor-is-over-object",
-							"objectClass": "Mouse",
-							"sid": 274853473350875,
-							"parameters": {
-								"object": "botonReiniciarRojo"
-							}
-						}
-					],
-					"actions": [
-						{
-							"id": "set-size",
-							"objectClass": "botonReiniciarRojo",
-							"sid": 944128328860911,
-							"parameters": {
-								"width": "642.643293",
-								"height": "160.623845"
-							}
-						}
-					],
-					"sid": 466376520514784
-				},
-				{
-					"eventType": "block",
-					"conditions": [
-						{
-							"id": "else",
-							"objectClass": "System",
-							"sid": 446935932506032
-						}
-					],
-					"actions": [
-						{
-							"id": "set-size",
-							"objectClass": "botonReiniciarRojo",
-							"sid": 609716625539460,
-							"parameters": {
-								"width": "632.740899 ",
-								"height": "156.587394"
-							}
-						}
-					],
-					"sid": 488407391641038
 				},
 				{
 					"eventType": "block",
@@ -733,6 +860,93 @@
 						}
 					],
 					"sid": 539453667167681
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "on-object-clicked",
+							"objectClass": "Mouse",
+							"sid": 570271362453721,
+							"parameters": {
+								"mouse-button": "left",
+								"click-type": "clicked",
+								"object-clicked": "botonMENUFinalEsc2"
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "go-to-layout-by-name",
+							"objectClass": "System",
+							"sid": 526821365904440,
+							"parameters": {
+								"layout": "\"Menu Inicio\""
+							}
+						},
+						{
+							"id": "play",
+							"objectClass": "Audio",
+							"sid": 608356077415687,
+							"parameters": {
+								"audio-file": {
+									"path": "boton 2"
+								},
+								"loop": "not-looping",
+								"volume": "0",
+								"stereo-pan": "0",
+								"tag-optional": "\"\""
+							}
+						}
+					],
+					"sid": 786815999092680
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "cursor-is-over-object",
+							"objectClass": "Mouse",
+							"sid": 522023458291950,
+							"parameters": {
+								"object": "botonMENUFinalEsc2"
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "set-size",
+							"objectClass": "botonMENUFinalEsc2",
+							"sid": 360705068890523,
+							"parameters": {
+								"width": "329.749984 ",
+								"height": "89.525165"
+							}
+						}
+					],
+					"sid": 301908772882124
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "else",
+							"objectClass": "System",
+							"sid": 231288366371384
+						}
+					],
+					"actions": [
+						{
+							"id": "set-size",
+							"objectClass": "botonMENUFinalEsc2",
+							"sid": 660113370176573,
+							"parameters": {
+								"width": "326.749984 ",
+								"height": "86.525165"
+							}
+						}
+					],
+					"sid": 675542848858270
 				}
 			],
 			"sid": 787474075185159
@@ -782,6 +996,20 @@
 								"y": "Ave.Y",
 								"create-hierarchy": false,
 								"template-name": "\"\""
+							}
+						},
+						{
+							"id": "play",
+							"objectClass": "Audio",
+							"sid": 587725655580155,
+							"parameters": {
+								"audio-file": {
+									"path": "explosion sfx"
+								},
+								"loop": "not-looping",
+								"volume": "0",
+								"stereo-pan": "0",
+								"tag-optional": "\"\""
 							}
 						},
 						{
@@ -866,6 +1094,20 @@
 							}
 						},
 						{
+							"id": "play",
+							"objectClass": "Audio",
+							"sid": 915598880484536,
+							"parameters": {
+								"audio-file": {
+									"path": "Explosion piedra"
+								},
+								"loop": "not-looping",
+								"volume": "0",
+								"stereo-pan": "0",
+								"tag-optional": "\"\""
+							}
+						},
+						{
 							"id": "destroy",
 							"objectClass": "Roca1",
 							"sid": 407776290898898
@@ -944,6 +1186,20 @@
 								"y": "Roca2.Y",
 								"create-hierarchy": false,
 								"template-name": "\"\""
+							}
+						},
+						{
+							"id": "play",
+							"objectClass": "Audio",
+							"sid": 315800657880678,
+							"parameters": {
+								"audio-file": {
+									"path": "Explosion piedra"
+								},
+								"loop": "not-looping",
+								"volume": "0",
+								"stereo-pan": "0",
+								"tag-optional": "\"\""
 							}
 						},
 						{
@@ -1581,6 +1837,20 @@
 							"parameters": {
 								"speed": "1100"
 							}
+						},
+						{
+							"id": "play",
+							"objectClass": "Audio",
+							"sid": 900225805200715,
+							"parameters": {
+								"audio-file": {
+									"path": "cartoon-zip"
+								},
+								"loop": "not-looping",
+								"volume": "0",
+								"stereo-pan": "0",
+								"tag-optional": "\"\""
+							}
 						}
 					],
 					"sid": 212538779828966
@@ -1725,16 +1995,17 @@
 					],
 					"actions": [
 						{
-							"id": "create-object",
-							"objectClass": "System",
-							"sid": 270236749383982,
+							"id": "play",
+							"objectClass": "Audio",
+							"sid": 146622675232577,
 							"parameters": {
-								"object-to-create": "ExplosionRoca",
-								"layer": "\"Nivel4\"",
-								"x": "Helicoptero.X",
-								"y": "Helicoptero.Y",
-								"create-hierarchy": false,
-								"template-name": "\"\""
+								"audio-file": {
+									"path": "alarma alerta3"
+								},
+								"loop": "not-looping",
+								"volume": "0",
+								"stereo-pan": "0",
+								"tag-optional": "\"\""
 							}
 						},
 						{
@@ -1802,6 +2073,20 @@
 							}
 						},
 						{
+							"id": "play",
+							"objectClass": "Audio",
+							"sid": 374720208594316,
+							"parameters": {
+								"audio-file": {
+									"path": "enemigo helicoptero"
+								},
+								"loop": "looping",
+								"volume": "0",
+								"stereo-pan": "0",
+								"tag-optional": "\"audio enemigo\""
+							}
+						},
+						{
 							"id": "set-angle-of-motion",
 							"objectClass": "Enemigo",
 							"sid": 778028889470572,
@@ -1855,6 +2140,20 @@
 							}
 						},
 						{
+							"id": "play",
+							"objectClass": "Audio",
+							"sid": 869052678143217,
+							"parameters": {
+								"audio-file": {
+									"path": "explosion sfx"
+								},
+								"loop": "not-looping",
+								"volume": "0",
+								"stereo-pan": "0",
+								"tag-optional": "\"\""
+							}
+						},
+						{
 							"id": "create-object",
 							"objectClass": "System",
 							"sid": 399523341997831,
@@ -1895,6 +2194,14 @@
 							"sid": 980061874274672,
 							"parameters": {
 								"layout": "\"GameOver\""
+							}
+						},
+						{
+							"id": "stop",
+							"objectClass": "Audio",
+							"sid": 757720807265175,
+							"parameters": {
+								"tag": "\"audio enemigo\""
 							}
 						}
 					],
@@ -2009,6 +2316,20 @@
 							"behaviorType": "Bala",
 							"parameters": {
 								"speed": "1100"
+							}
+						},
+						{
+							"id": "play",
+							"objectClass": "Audio",
+							"sid": 796174302179616,
+							"parameters": {
+								"audio-file": {
+									"path": "cartoon-zip"
+								},
+								"loop": "not-looping",
+								"volume": "0",
+								"stereo-pan": "0",
+								"tag-optional": "\"\""
 							}
 						}
 					],

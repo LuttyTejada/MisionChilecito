@@ -124,14 +124,12 @@
 			"confeti",
 			"Fondofinal",
 			"HelicopteroFinal",
-			"BotonMenuFinal",
 			"TextoGanaste",
 			"fondo2",
 			"misionChilecito",
 			"CreditoBoton",
 			"IniciarBton",
 			"pajaro",
-			"Helicptero",
 			"Audio",
 			"Vídeo",
 			"volverAlMenuBtn",
@@ -143,7 +141,8 @@
 			"botonMENUVerde",
 			"BOTONMenuRojo",
 			"botonReiniciarRojo",
-			"Fin"
+			"Fin",
+			"botonMENUFinalEsc2"
 		],
 		"subfolders": []
 	},
@@ -200,12 +199,205 @@
 					"file-info": {
 						"purpose": "none"
 					}
+				},
+				{
+					"name": "ganar.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 667723525890483,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "iniciar juego.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 960813185138687,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Explosion piedra.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 102517316544409,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "explosion sfx.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 486629066507159,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "cartoon-zip.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 965018800297458,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Whosh.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 628579253450787,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "alerta.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 192925937792758,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "alarma alerta3.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 294971640280812,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Caida.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 783527985052590,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "enemigo helicoptero.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 917226918694949,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "helicoptero.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 681492735206529,
+					"file-info": {
+						"purpose": "none"
+					}
 				}
 			],
 			"subfolders": []
 		},
 		"music": {
-			"items": [],
+			"items": [
+				{
+					"name": "alexzavesa-retro-synthwave-short-version-636333.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 295253921922163,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "alexzavesa-synthwave-retrowave-short-version-641118.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 238640798165908,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "kulakovka-retro-music-624647.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 556928769964419,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "monume-cyberpunk-636278.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 720240126656238,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "monume-game-636273.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 186520028102043,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "monume-peaceful-636279.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 376843714127507,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "monume-gameplay-shorts-636280.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 656804192111800,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "monume-synthwave-636319.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 614011111486234,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "nickpanek-chiptune-ending-212716.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 379555934214081,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "monume-retro-arcade-game-music-2-629774 (1).webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 232611964761300,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "monume-retro-arcade-game-music-2-629774.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 377220530899944,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "atlasaudio-game-game-music-576637.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 419673139390033,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "the_mountain-game-game-music-508018.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 283095897755654,
+					"file-info": {
+						"purpose": "none"
+					}
+				}
+			],
 			"subfolders": []
 		},
 		"video": {

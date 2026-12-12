@@ -468,7 +468,7 @@
 					"behaviors": {
 						"Bala": {
 							"properties": {
-								"speed": 300,
+								"speed": 350,
 								"acceleration": 0,
 								"gravity": 0,
 								"bounce-off-solids": false,
@@ -482,8 +482,8 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 1908,
-						"y": 846,
+						"x": 2260,
+						"y": 867,
 						"width": 651.7999925467257,
 						"height": 366.34857737112065,
 						"originX": 0.5,
