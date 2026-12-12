@@ -176,6 +176,96 @@
 				}
 			],
 			"sid": 636553363368999
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "every-x-seconds",
+					"objectClass": "System",
+					"sid": 244823364244842,
+					"parameters": {
+						"interval-seconds": "random(4, 8)"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "create-object",
+					"objectClass": "System",
+					"sid": 505049073416277,
+					"parameters": {
+						"object-to-create": "pajaro",
+						"layer": "0",
+						"x": "50",
+						"y": "random(100, 400)",
+						"create-hierarchy": false,
+						"template-name": "\"\""
+					}
+				}
+			],
+			"sid": 418572255987463
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "every-x-seconds",
+					"objectClass": "System",
+					"sid": 249454695477793,
+					"parameters": {
+						"interval-seconds": "random(8, 15)"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "create-object",
+					"objectClass": "System",
+					"sid": 567017673281227,
+					"parameters": {
+						"object-to-create": "Helicptero",
+						"layer": "0",
+						"x": "50",
+						"y": "random(100, 300)",
+						"create-hierarchy": false,
+						"template-name": "\"\""
+					}
+				}
+			],
+			"sid": 830125245694216
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-object-clicked",
+					"objectClass": "Mouse",
+					"sid": 380620124534510,
+					"parameters": {
+						"mouse-button": "left",
+						"click-type": "clicked",
+						"object-clicked": "pajaro"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "play",
+					"objectClass": "Audio",
+					"sid": 424114819528240,
+					"parameters": {
+						"audio-file": {
+							"path": "bichofeo"
+						},
+						"loop": "not-looping",
+						"volume": "0",
+						"stereo-pan": "0",
+						"tag-optional": "\"\""
+					}
+				}
+			],
+			"sid": 727691399295437
 		}
 	],
 	"sid": 766819823820127

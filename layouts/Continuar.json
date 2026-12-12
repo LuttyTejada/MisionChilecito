@@ -49,7 +49,7 @@
 						"enable-collisions": true,
 						"live-preview": false
 					},
-					"uid": 60,
+					"uid": 28,
 					"sid": 893469532381777,
 					"tags": "",
 					"instanceVariables": {},
@@ -83,7 +83,7 @@
 						"enable-collisions": true,
 						"live-preview": false
 					},
-					"uid": 61,
+					"uid": 29,
 					"sid": 685059347145150,
 					"tags": "",
 					"instanceVariables": {},
@@ -117,7 +117,7 @@
 						"enable-collisions": true,
 						"live-preview": false
 					},
-					"uid": 62,
+					"uid": 30,
 					"sid": 294100964478711,
 					"tags": "",
 					"instanceVariables": {},
@@ -151,7 +151,7 @@
 						"enable-collisions": true,
 						"live-preview": false
 					},
-					"uid": 63,
+					"uid": 31,
 					"sid": 465601960863500,
 					"tags": "",
 					"instanceVariables": {},
@@ -322,4 +322,4 @@
 	"vpY": 0.5,
 	"projection": "perspective",
 	"eventSheet": "Hoja de eventos 1"
-} 
+}

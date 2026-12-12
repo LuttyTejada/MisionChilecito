@@ -2,12 +2,12 @@
 	"name": "Nivel 3",
 	"layers": [
 		{
-			"name": "Nivel1",
+			"name": "Nivel3",
 			"overriden": 0,
 			"subLayers": [],
 			"instances": [
 				{
-					"type": "Fondo",
+					"type": "Fondo3Miranda",
 					"properties": {
 						"initially-visible": true,
 						"origin": "top-left",
@@ -25,19 +25,14 @@
 						"blend-margin-x": 0.1,
 						"blend-margin-y": 0.1
 					},
-
-					"uid": 12,
-					"sid": 567180774284700,
-
-					"uid": 59,
+					"uid": 27,
 					"sid": 325213902886238,
-
 					"tags": "",
 					"instanceVariables": {},
 					"behaviors": {},
 					"materialSurfaceType": "smooth",
 					"showing": true,
-					"locked": true,
+					"locked": false,
 					"world": {
 						"x": -22,
 						"y": -335,
@@ -115,7 +110,7 @@
 					"type": "Roca1",
 					"properties": {
 						"initially-visible": true,
-						"initial-animation": "Animation 1",
+						"initial-animation": "Roca nivel 3",
 						"initial-frame": 0,
 						"enable-collisions": true,
 						"live-preview": false
@@ -146,10 +141,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 1319,
-						"y": -360,
-						"width": 505.8978197927374,
-						"height": 563.156684891181,
+						"x": 1316,
+						"y": -292,
+						"width": 811.5135115150362,
+						"height": 461.1676789660066,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -166,7 +161,7 @@
 					"type": "Roca2",
 					"properties": {
 						"initially-visible": true,
-						"initial-animation": "roca1",
+						"initial-animation": "Roca nivel 3",
 						"initial-frame": 0,
 						"enable-collisions": true,
 						"live-preview": false
@@ -197,10 +192,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 1732,
-						"y": -370,
-						"width": 503.7465005259673,
-						"height": 562.8369991213887,
+						"x": 1975,
+						"y": -316,
+						"width": 804.3694121301736,
+						"height": 526.6440687316931,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -248,8 +243,8 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 904,
-						"y": -174,
+						"x": 833,
+						"y": -171,
 						"width": 156.81466898023356,
 						"height": 126.89269999774595,
 						"originX": 0.5,
@@ -262,6 +257,105 @@
 						],
 						"z": 0,
 						"angle": 3.1412585401636983
+					}
+				},
+				{
+					"type": "Meta",
+					"properties": {
+						"initially-visible": true,
+						"initial-animation": "Nivel3",
+						"initial-frame": 0,
+						"enable-collisions": true,
+						"live-preview": false
+					},
+					"uid": 45,
+					"sid": 825493659360367,
+					"tags": "",
+					"instanceVariables": {},
+					"behaviors": {
+						"Bala": {
+							"properties": {
+								"speed": 250,
+								"acceleration": 0,
+								"gravity": 0,
+								"bounce-off-solids": false,
+								"set-angle": false,
+								"step": false,
+								"enabled": false
+							}
+						},
+						"Sólido": {
+							"properties": {
+								"enabled": true,
+								"use-instance-tags": true,
+								"tags": ""
+							}
+						}
+					},
+					"materialSurfaceType": "smooth",
+					"showing": true,
+					"locked": false,
+					"world": {
+						"x": 2361,
+						"y": 777,
+						"width": 823.8288532724164,
+						"height": 560.8046560810817,
+						"originX": 0.5,
+						"originY": 0.5,
+						"color": [
+							1,
+							1,
+							1,
+							1
+						],
+						"z": 0,
+						"angle": 0
+					}
+				},
+				{
+					"type": "Viento",
+					"properties": {
+						"initially-visible": true,
+						"initial-animation": "Animation 1",
+						"initial-frame": 0,
+						"enable-collisions": true,
+						"live-preview": false
+					},
+					"uid": 46,
+					"sid": 968393060691420,
+					"tags": "",
+					"instanceVariables": {},
+					"behaviors": {
+						"Bala": {
+							"properties": {
+								"speed": 400,
+								"acceleration": 0,
+								"gravity": 0,
+								"bounce-off-solids": false,
+								"set-angle": true,
+								"step": false,
+								"enabled": false
+							}
+						}
+					},
+					"materialSurfaceType": "smooth",
+					"showing": true,
+					"locked": false,
+					"world": {
+						"x": 2350,
+						"y": 272,
+						"width": 734,
+						"height": 558,
+						"originX": 0.5,
+						"originY": 0.5,
+						"color": [
+							1,
+							1,
+							1,
+							1
+						],
+						"z": 0,
+						"angle": 0
 					}
 				}
 			],

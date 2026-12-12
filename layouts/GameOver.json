@@ -15,7 +15,7 @@
 						"enable-collisions": true,
 						"live-preview": false
 					},
-					"uid": 64,
+					"uid": 32,
 					"sid": 592809821296660,
 					"tags": "",
 					"instanceVariables": {},
@@ -24,7 +24,7 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 959,
+						"x": 960,
 						"y": 542,
 						"width": 1920,
 						"height": 1080,
@@ -39,8 +39,7 @@
 						"z": 0,
 						"angle": 0
 					}
-				}, 
-				
+				},
 				{
 					"type": "BotonReiniciar",
 					"properties": {
@@ -84,7 +83,7 @@
 						"enable-collisions": true,
 						"live-preview": false
 					},
-					"uid": 65,
+					"uid": 35,
 					"sid": 356422902373610,
 					"tags": "",
 					"instanceVariables": {},
@@ -152,7 +151,7 @@
 						"enable-collisions": true,
 						"live-preview": false
 					},
-					"uid": 66,
+					"uid": 36,
 					"sid": 642916402205239,
 					"tags": "",
 					"instanceVariables": {},
