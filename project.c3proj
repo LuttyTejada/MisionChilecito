@@ -134,7 +134,10 @@
 			"Helicptero",
 			"Audio",
 			"Vídeo",
-			"volverAlMenuBtn"
+			"volverAlMenuBtn",
+			"Fondo4",
+			"SignoExclamacion",
+			"Enemigo"
 		],
 		"subfolders": []
 	},
