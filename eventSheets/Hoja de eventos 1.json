@@ -35,7 +35,7 @@
 			"eventType": "variable",
 			"name": "DuracionNivel",
 			"type": "number",
-			"initialValue": "20",
+			"initialValue": "45",
 			"comment": "",
 			"isStatic": false,
 			"isConstant": false,

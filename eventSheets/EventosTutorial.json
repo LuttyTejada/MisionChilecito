@@ -151,11 +151,37 @@
 				{
 					"id": "compare-eventvar",
 					"objectClass": "System",
-					"sid": 411578483247255,
+					"sid": 337637400784745,
+					"parameters": {
+						"variable": "PasoTutorial",
+						"comparison": 0,
+						"value": "4"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "set-text",
+					"objectClass": "TextoTutorial",
+					"sid": 364968650944042,
+					"parameters": {
+						"text": "\"Buena suerte en la mision.\n¡Llega a salvo!\nClick para empezar nivel\""
+					}
+				}
+			],
+			"sid": 140904604123327
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "compare-eventvar",
+					"objectClass": "System",
+					"sid": 628927061490576,
 					"parameters": {
 						"variable": "PasoTutorial",
 						"comparison": 5,
-						"value": "4"
+						"value": "5"
 					}
 				}
 			],
@@ -264,11 +290,11 @@
 				{
 					"id": "compare-eventvar",
 					"objectClass": "System",
-					"sid": 965499351083123,
+					"sid": 440620222740915,
 					"parameters": {
 						"variable": "PasoTutorial",
 						"comparison": 5,
-						"value": "2"
+						"value": "3"
 					}
 				},
 				{

@@ -185,7 +185,7 @@
 						"blend-margin-x": 0.1,
 						"blend-margin-y": 0.1
 					},
-					"uid": 67,
+					"uid": 17,
 					"sid": 274288544823787,
 					"tags": "",
 					"instanceVariables": {},
@@ -194,9 +194,9 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": -20,
-						"y": -343,
-						"width": 10590,
+						"x": -15,
+						"y": -329,
+						"width": 10616,
 						"height": 1439,
 						"originX": 0,
 						"originY": 0,
@@ -313,7 +313,7 @@
 						"enable-collisions": true,
 						"live-preview": false
 					},
-					"uid": 68,
+					"uid": 73,
 					"sid": 104862941124069,
 					"tags": "",
 					"instanceVariables": {},
@@ -364,7 +364,7 @@
 						"enable-collisions": true,
 						"live-preview": false
 					},
-					"uid": 69,
+					"uid": 75,
 					"sid": 645421895290823,
 					"tags": "",
 					"instanceVariables": {},
@@ -410,7 +410,7 @@
 						"enable-collisions": true,
 						"live-preview": false
 					},
-					"uid": 70,
+					"uid": 74,
 					"sid": 224548178032984,
 					"tags": "",
 					"instanceVariables": {},
