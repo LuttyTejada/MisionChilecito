@@ -1,0 +1,395 @@
+{
+	"name": "EventosTutorial",
+	"events": [
+		{
+			"eventType": "variable",
+			"name": "PasoTutorial",
+			"type": "number",
+			"initialValue": "0",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 992769032262702
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-start-of-layout",
+					"objectClass": "System",
+					"sid": 270306144981810
+				}
+			],
+			"actions": [
+				{
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 158541735906957,
+					"parameters": {
+						"variable": "PasoTutorial",
+						"value": "0"
+					}
+				},
+				{
+					"id": "set-text",
+					"objectClass": "TextoTutorial",
+					"sid": 822465527243869,
+					"parameters": {
+						"text": "\"Nueva Misión: llevar agua para el incendio en Chilecito.\r\nClic para continuar.\""
+					}
+				}
+			],
+			"sid": 758692073786991
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-click",
+					"objectClass": "Mouse",
+					"sid": 407089541165233,
+					"parameters": {
+						"mouse-button": "left",
+						"click-type": "clicked"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "add-to-eventvar",
+					"objectClass": "System",
+					"sid": 657577037707761,
+					"parameters": {
+						"variable": "PasoTutorial",
+						"value": "1"
+					}
+				}
+			],
+			"sid": 920977965013483
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "compare-eventvar",
+					"objectClass": "System",
+					"sid": 827494020066943,
+					"parameters": {
+						"variable": "PasoTutorial",
+						"comparison": 0,
+						"value": "1"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "set-text",
+					"objectClass": "TextoTutorial",
+					"sid": 385697315243513,
+					"parameters": {
+						"text": "\"Usa las flechas Arriba y Abajo para mover el helicóptero. \nClic para continuar\""
+					}
+				}
+			],
+			"sid": 749934722896850
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "compare-eventvar",
+					"objectClass": "System",
+					"sid": 257130594362297,
+					"parameters": {
+						"variable": "PasoTutorial",
+						"comparison": 0,
+						"value": "2"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "set-text",
+					"objectClass": "TextoTutorial",
+					"sid": 532708702165531,
+					"parameters": {
+						"text": "\"Esquiva los obstaculos.\nClick para continuar\""
+					}
+				}
+			],
+			"sid": 966820101466028
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "compare-eventvar",
+					"objectClass": "System",
+					"sid": 938178598171691,
+					"parameters": {
+						"variable": "PasoTutorial",
+						"comparison": 0,
+						"value": "3"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "set-text",
+					"objectClass": "TextoTutorial",
+					"sid": 216640048915660,
+					"parameters": {
+						"text": "\"Los vientos fuertes te hacen caer.\nUsa la barra espaciadora para contrarestarlo.\nClick para continuar\""
+					}
+				}
+			],
+			"sid": 597308996576697
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "compare-eventvar",
+					"objectClass": "System",
+					"sid": 411578483247255,
+					"parameters": {
+						"variable": "PasoTutorial",
+						"comparison": 5,
+						"value": "4"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 113362243171146,
+					"parameters": {
+						"variable": "NivelActual",
+						"value": "1"
+					}
+				},
+				{
+					"id": "go-to-layout-by-name",
+					"objectClass": "System",
+					"sid": 798431315079005,
+					"parameters": {
+						"layout": "\"Nivel \" & NivelActual"
+					}
+				}
+			],
+			"sid": 444988171774121
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "every-x-seconds",
+					"objectClass": "System",
+					"sid": 155381179294527,
+					"parameters": {
+						"interval-seconds": "6"
+					}
+				},
+				{
+					"id": "compare-eventvar",
+					"objectClass": "System",
+					"sid": 149661879937109,
+					"parameters": {
+						"variable": "PasoTutorial",
+						"comparison": 5,
+						"value": "2"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "create-object",
+					"objectClass": "System",
+					"sid": 227973601676103,
+					"parameters": {
+						"object-to-create": "Ave",
+						"layer": "0",
+						"x": "2000",
+						"y": "random(150, 410)",
+						"create-hierarchy": false,
+						"template-name": "\"\""
+					}
+				}
+			],
+			"sid": 712805697269772
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "compare-eventvar",
+					"objectClass": "System",
+					"sid": 536223527632208,
+					"parameters": {
+						"variable": "PasoTutorial",
+						"comparison": 5,
+						"value": "2"
+					}
+				},
+				{
+					"id": "every-x-seconds",
+					"objectClass": "System",
+					"sid": 140692910325401,
+					"parameters": {
+						"interval-seconds": "7"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "create-object",
+					"objectClass": "System",
+					"sid": 491907341227010,
+					"parameters": {
+						"object-to-create": "Roca1",
+						"layer": "0",
+						"x": "2000",
+						"y": "random(920, 1000)",
+						"create-hierarchy": false,
+						"template-name": "\"\""
+					}
+				}
+			],
+			"sid": 673430695879266
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "compare-eventvar",
+					"objectClass": "System",
+					"sid": 965499351083123,
+					"parameters": {
+						"variable": "PasoTutorial",
+						"comparison": 5,
+						"value": "2"
+					}
+				},
+				{
+					"id": "every-x-seconds",
+					"objectClass": "System",
+					"sid": 226361665940638,
+					"parameters": {
+						"interval-seconds": "15"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "create-object",
+					"objectClass": "System",
+					"sid": 923702079357026,
+					"parameters": {
+						"object-to-create": "Viento",
+						"layer": "0",
+						"x": "2000",
+						"y": "520",
+						"create-hierarchy": false,
+						"template-name": "\"\""
+					}
+				},
+				{
+					"id": "set-enabled",
+					"objectClass": "Viento",
+					"sid": 831336246065939,
+					"behaviorType": "Bala",
+					"parameters": {
+						"state": "enabled"
+					}
+				},
+				{
+					"id": "set-angle",
+					"objectClass": "Viento",
+					"sid": 604576757021287,
+					"parameters": {
+						"angle": "180"
+					}
+				}
+			],
+			"sid": 889867619079137
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "is-overlapping-another-object",
+					"objectClass": "Helicoptero",
+					"sid": 911075807340849,
+					"parameters": {
+						"object": "Viento"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "start-timer",
+					"objectClass": "Helicoptero",
+					"sid": 404934205829090,
+					"behaviorType": "Temporizador",
+					"parameters": {
+						"duration": "3",
+						"type": "once",
+						"tag": "\"CaidaViento\""
+					}
+				}
+			],
+			"sid": 643025905629916
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "is-timer-running",
+					"objectClass": "Helicoptero",
+					"sid": 522433791866542,
+					"behaviorType": "Temporizador",
+					"parameters": {
+						"tag": "\"CaidaViento\""
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "set-y",
+					"objectClass": "Helicoptero",
+					"sid": 470602885164264,
+					"parameters": {
+						"y": "Helicoptero.Y + 750 * dt"
+					}
+				}
+			],
+			"sid": 955142993842170
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "key-is-down",
+					"objectClass": "Teclado",
+					"sid": 579243423570231,
+					"parameters": {
+						"key": 32
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "set-y",
+					"objectClass": "Helicoptero",
+					"sid": 319637190059952,
+					"parameters": {
+						"y": "Helicoptero.Y - 1500 * dt"
+					}
+				}
+			],
+			"sid": 370494660422804
+		}
+	],
+	"sid": 949031867856745
+}

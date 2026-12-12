@@ -19,9 +19,9 @@
 				{
 					"id": "go-to-layout",
 					"objectClass": "System",
-					"sid": 594157328277730,
+					"sid": 197669910023743,
 					"parameters": {
-						"layout": "Nivel 1"
+						"layout": "Tutorial"
 					}
 				},
 				{
