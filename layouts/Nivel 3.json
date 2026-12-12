@@ -25,8 +25,13 @@
 						"blend-margin-x": 0.1,
 						"blend-margin-y": 0.1
 					},
+
 					"uid": 12,
 					"sid": 567180774284700,
+
+					"uid": 59,
+					"sid": 325213902886238,
+
 					"tags": "",
 					"instanceVariables": {},
 					"behaviors": {},

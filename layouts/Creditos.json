@@ -44,7 +44,7 @@
 				{
 					"type": "volverAlMenuBtn",
 					"properties": {
-						"initially-visible": false,
+						"initially-visible": true,
 						"initial-animation": "Default",
 						"initial-frame": 0,
 						"enable-collisions": true,
