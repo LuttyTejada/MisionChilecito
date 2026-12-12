@@ -1,7 +1,7 @@
 {
-	"name": "BotonReiniciar",
+	"name": "BOTONMenuRojo",
 	"plugin-id": "Sprite",
-	"sid": 809199642423011,
+	"sid": 751877027684982,
 	"isGlobal": false,
 	"editorNewInstanceIsReplica": true,
 	"instanceVariables": [],
@@ -12,34 +12,22 @@
 			{
 				"frames": [
 					{
-						"width": 1261,
-						"height": 292,
+						"width": 1188,
+						"height": 294,
 						"originX": 0.5,
 						"originY": 0.5,
 						"originalSource": "",
 						"exportFormat": "lossless",
 						"exportQuality": 0.8,
 						"fileType": "image/png",
-						"imageSpriteId": 3653701,
-						"collisionPoly": {
-							"points": [
-								0.057097541633624106,
-								0.0684931506849315,
-								0.9952418715305313,
-								0.2773972602739726,
-								0.9532117367168914,
-								0.9657534246575339,
-								0.012688342585249802,
-								0.8561643835616435
-							]
-						},
+						"imageSpriteId": 2293381,
 						"useCollisionPoly": true,
 						"duration": 1,
 						"tag": ""
 					}
 				],
-				"sid": 897594765956855,
-				"name": "Animation 1",
+				"sid": 517663781265132,
+				"name": "Default",
 				"isLooping": false,
 				"isPingPong": false,
 				"repeatCount": 1,

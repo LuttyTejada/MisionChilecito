@@ -1,7 +1,7 @@
 {
-	"name": "BotonContinuar",
+	"name": "botonMENUVerde",
 	"plugin-id": "Sprite",
-	"sid": 106237845937958,
+	"sid": 651359060692042,
 	"isGlobal": false,
 	"editorNewInstanceIsReplica": true,
 	"instanceVariables": [],
@@ -12,34 +12,22 @@
 			{
 				"frames": [
 					{
-						"width": 1269,
-						"height": 325,
+						"width": 1188,
+						"height": 294,
 						"originX": 0.5,
 						"originY": 0.5,
 						"originalSource": "",
 						"exportFormat": "lossless",
 						"exportQuality": 0.8,
 						"fileType": "image/png",
-						"imageSpriteId": 8677892,
-						"collisionPoly": {
-							"points": [
-								0.061465721040189124,
-								0.09846153846153846,
-								0.9936958234830575,
-								0.27692307692307694,
-								0.9416863672182821,
-								0.9076923076923077,
-								0.01103230890464933,
-								0.7200000000000003
-							]
-						},
+						"imageSpriteId": 5841103,
 						"useCollisionPoly": true,
 						"duration": 1,
 						"tag": ""
 					}
 				],
-				"sid": 932028620176455,
-				"name": "Animation 1",
+				"sid": 453941610499056,
+				"name": "Default",
 				"isLooping": false,
 				"isPingPong": false,
 				"repeatCount": 1,

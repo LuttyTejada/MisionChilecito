@@ -1,47 +1,39 @@
 {
-	"name": "Textocontinuar",
+	"name": "Fin",
 	"plugin-id": "Sprite",
-	"sid": 124217709687644,
+	"sid": 969900349423991,
 	"isGlobal": false,
 	"editorNewInstanceIsReplica": true,
 	"instanceVariables": [],
-	"behaviorTypes": [],
+	"behaviorTypes": [
+		{
+			"behaviorId": "Bullet",
+			"name": "Bala",
+			"sid": 124716488798343
+		}
+	],
 	"effectTypes": [],
 	"animations": {
 		"items": [
 			{
 				"frames": [
 					{
-						"width": 1789,
-						"height": 209,
+						"width": 1128,
+						"height": 634,
 						"originX": 0.5,
 						"originY": 0.5,
 						"originalSource": "",
 						"exportFormat": "lossless",
 						"exportQuality": 0.8,
 						"fileType": "image/png",
-						"imageSpriteId": 8971692,
-						"collisionPoly": {
-							"points": [
-								0.9670206819452208,
-								0.22966507177033493,
-								0.9742873113471213,
-								0.7894736842105263,
-								0.3437674678591392,
-								0.7942583732057417,
-								0.013415315818893237,
-								0.69377990430622,
-								0.02850754611514813,
-								0.23923444976076555
-							]
-						},
+						"imageSpriteId": 6525600,
 						"useCollisionPoly": true,
 						"duration": 1,
 						"tag": ""
 					}
 				],
-				"sid": 478366835996818,
-				"name": "Animation 1",
+				"sid": 118956903488358,
+				"name": "Default",
 				"isLooping": false,
 				"isPingPong": false,
 				"repeatCount": 1,

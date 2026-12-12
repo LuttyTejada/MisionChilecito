@@ -1,7 +1,7 @@
 {
-	"name": "botonmenugameover",
+	"name": "botonReiniciarRojo",
 	"plugin-id": "Sprite",
-	"sid": 561269336078359,
+	"sid": 331692641170505,
 	"isGlobal": false,
 	"editorNewInstanceIsReplica": true,
 	"instanceVariables": [],
@@ -12,34 +12,22 @@
 			{
 				"frames": [
 					{
-						"width": 1253,
-						"height": 337,
-						"originX": 0.49960095770151636,
-						"originY": 0.5222551928783383,
+						"width": 1188,
+						"height": 294,
+						"originX": 0.5,
+						"originY": 0.5,
 						"originalSource": "",
 						"exportFormat": "lossless",
 						"exportQuality": 0.8,
 						"fileType": "image/png",
-						"imageSpriteId": 2962508,
-						"collisionPoly": {
-							"points": [
-								0.052673583399840386,
-								0.13056379821958458,
-								0.9968076616121309,
-								0.3086053412462908,
-								0.9417398244213887,
-								0.9109792284866469,
-								0.0015961691939345571,
-								0.7299703264094959
-							]
-						},
+						"imageSpriteId": 836097,
 						"useCollisionPoly": true,
 						"duration": 1,
 						"tag": ""
 					}
 				],
-				"sid": 419244895239780,
-				"name": "Animation 1",
+				"sid": 600320541003120,
+				"name": "Default",
 				"isLooping": false,
 				"isPingPong": false,
 				"repeatCount": 1,

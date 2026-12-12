@@ -24,44 +24,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 960,
+						"x": 958,
 						"y": 542,
 						"width": 1920,
 						"height": 1080,
-						"originX": 0.5,
-						"originY": 0.5,
-						"color": [
-							1,
-							1,
-							1,
-							1
-						],
-						"z": 0,
-						"angle": 0
-					}
-				},
-				{
-					"type": "BotonReiniciar",
-					"properties": {
-						"initially-visible": true,
-						"initial-animation": "Animation 1",
-						"initial-frame": 0,
-						"enable-collisions": true,
-						"live-preview": false
-					},
-					"uid": 33,
-					"sid": 687821096811815,
-					"tags": "",
-					"instanceVariables": {},
-					"behaviors": {},
-					"materialSurfaceType": "smooth",
-					"showing": true,
-					"locked": false,
-					"world": {
-						"x": 960,
-						"y": 485,
-						"width": 713.1781858327251,
-						"height": 176.1657654743503,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -96,40 +62,6 @@
 						"y": 254,
 						"width": 1131.1988898429677,
 						"height": 266.37225575939965,
-						"originX": 0.5,
-						"originY": 0.5,
-						"color": [
-							1,
-							1,
-							1,
-							1
-						],
-						"z": 0,
-						"angle": 0
-					}
-				},
-				{
-					"type": "TextoReiniciar",
-					"properties": {
-						"initially-visible": true,
-						"initial-animation": "Animation 1",
-						"initial-frame": 0,
-						"enable-collisions": true,
-						"live-preview": false
-					},
-					"uid": 34,
-					"sid": 119504477465401,
-					"tags": "",
-					"instanceVariables": {},
-					"behaviors": {},
-					"materialSurfaceType": "smooth",
-					"showing": true,
-					"locked": false,
-					"world": {
-						"x": 965,
-						"y": 492,
-						"width": 619.1851218725212,
-						"height": 103.26978898473452,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -381,16 +313,16 @@
 					}
 				},
 				{
-					"type": "botonmenugameover",
+					"type": "BOTONMenuRojo",
 					"properties": {
 						"initially-visible": true,
-						"initial-animation": "Animation 1",
+						"initial-animation": "Default",
 						"initial-frame": 0,
 						"enable-collisions": true,
 						"live-preview": false
 					},
-					"uid": 50,
-					"sid": 534788908601586,
+					"uid": 78,
+					"sid": 173765592712726,
 					"tags": "",
 					"instanceVariables": {},
 					"behaviors": {},
@@ -398,12 +330,12 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 959.5,
-						"y": 654,
-						"width": 568.898769632191,
-						"height": 153.0078893583786,
-						"originX": 0.49960095770151636,
-						"originY": 0.5222551928783383,
+						"x": 962,
+						"y": 652,
+						"width": 481.67661191916847,
+						"height": 119.20279789918816,
+						"originX": 0.5,
+						"originY": 0.5,
 						"color": [
 							1,
 							1,
@@ -415,16 +347,16 @@
 					}
 				},
 				{
-					"type": "Textomenu",
+					"type": "botonReiniciarRojo",
 					"properties": {
 						"initially-visible": true,
-						"initial-animation": "Animation 1",
+						"initial-animation": "Default",
 						"initial-frame": 0,
 						"enable-collisions": true,
 						"live-preview": false
 					},
-					"uid": 51,
-					"sid": 250506092961981,
+					"uid": 79,
+					"sid": 976095347654197,
 					"tags": "",
 					"instanceVariables": {},
 					"behaviors": {},
@@ -432,12 +364,12 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 960,
-						"y": 664,
-						"width": 261.39144319569687,
-						"height": 86.96987188354521,
-						"originX": 0.49953917050691243,
-						"originY": 0.6759002770083102,
+						"x": 947.1476842198877,
+						"y": 484.9353342318789,
+						"width": 632.7408990772208,
+						"height": 156.58739421607993,
+						"originX": 0.5,
+						"originY": 0.5,
 						"color": [
 							1,
 							1,
