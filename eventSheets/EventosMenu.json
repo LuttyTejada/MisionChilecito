@@ -5,6 +5,41 @@
 			"eventType": "block",
 			"conditions": [
 				{
+					"id": "on-start-of-layout",
+					"objectClass": "System",
+					"sid": 350467096074891
+				}
+			],
+			"actions": [
+				{
+					"id": "stop",
+					"objectClass": "Audio",
+					"sid": 821763534178400,
+					"parameters": {
+						"tag": "\"musica\""
+					}
+				},
+				{
+					"id": "play",
+					"objectClass": "Audio",
+					"sid": 723731611951282,
+					"parameters": {
+						"audio-file": {
+							"path": "Menu - Seven Reasons"
+						},
+						"loop": "looping",
+						"volume": "0",
+						"stereo-pan": "0",
+						"tag-optional": "\"musica\""
+					}
+				}
+			],
+			"sid": 573944209214494
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
 					"id": "on-object-clicked",
 					"objectClass": "Mouse",
 					"sid": 458157979434685,

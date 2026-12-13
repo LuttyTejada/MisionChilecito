@@ -35,7 +35,7 @@
 			"eventType": "variable",
 			"name": "DuracionNivel",
 			"type": "number",
-			"initialValue": "20",
+			"initialValue": "45",
 			"comment": "",
 			"isStatic": false,
 			"isConstant": false,
@@ -155,6 +155,14 @@
 								"variable": "MetaActivada",
 								"value": "0"
 							}
+						},
+						{
+							"id": "stop",
+							"objectClass": "Audio",
+							"sid": 427949049097819,
+							"parameters": {
+								"tag": "\"musica\""
+							}
 						}
 					],
 					"sid": 804291304565943,
@@ -181,6 +189,20 @@
 									"parameters": {
 										"variable": "NivelActual",
 										"value": "1"
+									}
+								},
+								{
+									"id": "play",
+									"objectClass": "Audio",
+									"sid": 718036982228237,
+									"parameters": {
+										"audio-file": {
+											"path": "Nivel - Have A Great Summer"
+										},
+										"loop": "looping",
+										"volume": "-6",
+										"stereo-pan": "0",
+										"tag-optional": "\"musica\""
 									}
 								}
 							],
@@ -209,6 +231,20 @@
 										"variable": "NivelActual",
 										"value": "2"
 									}
+								},
+								{
+									"id": "play",
+									"objectClass": "Audio",
+									"sid": 173635956498111,
+									"parameters": {
+										"audio-file": {
+											"path": "Nivel - Batteries Not Included AA"
+										},
+										"loop": "looping",
+										"volume": "-6",
+										"stereo-pan": "0",
+										"tag-optional": "\"musica\""
+									}
 								}
 							],
 							"sid": 370450886575917
@@ -236,6 +272,20 @@
 										"variable": "NivelActual",
 										"value": "3"
 									}
+								},
+								{
+									"id": "play",
+									"objectClass": "Audio",
+									"sid": 477053563513878,
+									"parameters": {
+										"audio-file": {
+											"path": "alexzavesa-retro-synthwave-short-version-636333"
+										},
+										"loop": "looping",
+										"volume": "-6",
+										"stereo-pan": "0",
+										"tag-optional": "\"musica\""
+									}
 								}
 							],
 							"sid": 661656051887318
@@ -262,6 +312,20 @@
 									"parameters": {
 										"variable": "NivelActual",
 										"value": "4"
+									}
+								},
+								{
+									"id": "play",
+									"objectClass": "Audio",
+									"sid": 380162483912568,
+									"parameters": {
+										"audio-file": {
+											"path": "Nivel 4"
+										},
+										"loop": "looping",
+										"volume": "-6",
+										"stereo-pan": "0",
+										"tag-optional": "\"musica\""
 									}
 								}
 							],
@@ -404,13 +468,13 @@
 						{
 							"id": "play",
 							"objectClass": "Audio",
-							"sid": 507030744970209,
+							"sid": 148907994645953,
 							"parameters": {
 								"audio-file": {
 									"path": "ganar"
 								},
 								"loop": "not-looping",
-								"volume": "0",
+								"volume": "100",
 								"stereo-pan": "0",
 								"tag-optional": "\"\""
 							}
