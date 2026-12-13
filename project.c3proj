@@ -141,7 +141,6 @@
 			"botonMENUVerde",
 			"BOTONMenuRojo",
 			"botonReiniciarRojo",
-			"Fin",
 			"botonMENUFinalEsc2"
 		],
 		"subfolders": []
@@ -295,6 +294,14 @@
 					"file-info": {
 						"purpose": "none"
 					}
+				},
+				{
+					"name": "perder ver1.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 869200893361964,
+					"file-info": {
+						"purpose": "none"
+					}
 				}
 			],
 			"subfolders": []
@@ -334,38 +341,6 @@
 					}
 				},
 				{
-					"name": "monume-game-636273.webm",
-					"type": "audio/webm; codecs=opus",
-					"sid": 186520028102043,
-					"file-info": {
-						"purpose": "none"
-					}
-				},
-				{
-					"name": "monume-peaceful-636279.webm",
-					"type": "audio/webm; codecs=opus",
-					"sid": 376843714127507,
-					"file-info": {
-						"purpose": "none"
-					}
-				},
-				{
-					"name": "monume-gameplay-shorts-636280.webm",
-					"type": "audio/webm; codecs=opus",
-					"sid": 656804192111800,
-					"file-info": {
-						"purpose": "none"
-					}
-				},
-				{
-					"name": "monume-synthwave-636319.webm",
-					"type": "audio/webm; codecs=opus",
-					"sid": 614011111486234,
-					"file-info": {
-						"purpose": "none"
-					}
-				},
-				{
 					"name": "nickpanek-chiptune-ending-212716.webm",
 					"type": "audio/webm; codecs=opus",
 					"sid": 379555934214081,
@@ -374,33 +349,9 @@
 					}
 				},
 				{
-					"name": "monume-retro-arcade-game-music-2-629774 (1).webm",
-					"type": "audio/webm; codecs=opus",
-					"sid": 232611964761300,
-					"file-info": {
-						"purpose": "none"
-					}
-				},
-				{
 					"name": "monume-retro-arcade-game-music-2-629774.webm",
 					"type": "audio/webm; codecs=opus",
 					"sid": 377220530899944,
-					"file-info": {
-						"purpose": "none"
-					}
-				},
-				{
-					"name": "atlasaudio-game-game-music-576637.webm",
-					"type": "audio/webm; codecs=opus",
-					"sid": 419673139390033,
-					"file-info": {
-						"purpose": "none"
-					}
-				},
-				{
-					"name": "the_mountain-game-game-music-508018.webm",
-					"type": "audio/webm; codecs=opus",
-					"sid": 283095897755654,
 					"file-info": {
 						"purpose": "none"
 					}

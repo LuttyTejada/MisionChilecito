@@ -165,7 +165,34 @@
 								{
 									"id": "compare-two-values",
 									"objectClass": "System",
-									"sid": 636685640748079,
+									"sid": 266888781407857,
+									"parameters": {
+										"first-value": "LayoutName",
+										"comparison": 0,
+										"second-value": "\"Nivel 1\""
+									}
+								}
+							],
+							"actions": [
+								{
+									"id": "set-eventvar-value",
+									"objectClass": "System",
+									"sid": 566327504314451,
+									"parameters": {
+										"variable": "NivelActual",
+										"value": "1"
+									}
+								}
+							],
+							"sid": 849068977012147
+						},
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "compare-two-values",
+									"objectClass": "System",
+									"sid": 857354123501297,
 									"parameters": {
 										"first-value": "LayoutName",
 										"comparison": 0,
@@ -177,14 +204,14 @@
 								{
 									"id": "set-eventvar-value",
 									"objectClass": "System",
-									"sid": 814558406044083,
+									"sid": 204380700799113,
 									"parameters": {
 										"variable": "NivelActual",
 										"value": "2"
 									}
 								}
 							],
-							"sid": 849068977012147
+							"sid": 370450886575917
 						},
 						{
 							"eventType": "block",
@@ -235,15 +262,6 @@
 									"parameters": {
 										"variable": "NivelActual",
 										"value": "4"
-									}
-								},
-								{
-									"id": "set-eventvar-value",
-									"objectClass": "System",
-									"sid": 927605191396788,
-									"parameters": {
-										"variable": "DuracionNivel",
-										"value": "45"
 									}
 								}
 							],
@@ -346,114 +364,6 @@
 					"eventType": "block",
 					"conditions": [
 						{
-							"id": "compare-two-values",
-							"objectClass": "System",
-							"sid": 344099445200808,
-							"parameters": {
-								"first-value": "LayoutName",
-								"comparison": 0,
-								"second-value": "\"Nivel 4\""
-							}
-						},
-						{
-							"id": "compare-two-values",
-							"objectClass": "System",
-							"sid": 463091092825850,
-							"parameters": {
-								"first-value": "TiempoNivel",
-								"comparison": 5,
-								"second-value": "DuracionNivel"
-							}
-						},
-						{
-							"id": "trigger-once-while-true",
-							"objectClass": "System",
-							"sid": 994665895540813
-						}
-					],
-					"actions": [
-						{
-							"id": "set-enabled",
-							"objectClass": "Fin",
-							"sid": 786256604166917,
-							"behaviorType": "Bala",
-							"parameters": {
-								"state": "enabled"
-							}
-						},
-						{
-							"id": "set-angle-of-motion",
-							"objectClass": "Fin",
-							"sid": 570371005908332,
-							"behaviorType": "Bala",
-							"parameters": {
-								"angle": "180"
-							}
-						}
-					],
-					"sid": 375859151264112
-				},
-				{
-					"eventType": "block",
-					"conditions": [
-						{
-							"id": "on-collision-with-another-object",
-							"objectClass": "Helicoptero",
-							"sid": 900899073118306,
-							"parameters": {
-								"object": "Fin"
-							}
-						},
-						{
-							"id": "compare-two-values",
-							"objectClass": "System",
-							"sid": 872247461104186,
-							"parameters": {
-								"first-value": "LayoutName",
-								"comparison": 0,
-								"second-value": "\"Nivel 4\""
-							}
-						}
-					],
-					"actions": [
-						{
-							"id": "set-enabled",
-							"objectClass": "Fin",
-							"sid": 985094561170286,
-							"behaviorType": "Bala",
-							"parameters": {
-								"state": "disabled"
-							}
-						},
-						{
-							"id": "go-to-layout-by-name",
-							"objectClass": "System",
-							"sid": 720830630294588,
-							"parameters": {
-								"layout": "\"Final\""
-							}
-						},
-						{
-							"id": "play",
-							"objectClass": "Audio",
-							"sid": 683453436304776,
-							"parameters": {
-								"audio-file": {
-									"path": "ganar"
-								},
-								"loop": "not-looping",
-								"volume": "0",
-								"stereo-pan": "0",
-								"tag-optional": "\"\""
-							}
-						}
-					],
-					"sid": 439567882114152
-				},
-				{
-					"eventType": "block",
-					"conditions": [
-						{
 							"id": "compare-x",
 							"objectClass": "Meta",
 							"sid": 321072271567338,
@@ -470,16 +380,6 @@
 								"variable": "MetaActivada",
 								"comparison": 0,
 								"value": "1"
-							}
-						},
-						{
-							"id": "compare-two-values",
-							"objectClass": "System",
-							"sid": 283974066153463,
-							"parameters": {
-								"first-value": "LayoutName",
-								"comparison": 1,
-								"second-value": "\"Nivel 4\""
 							}
 						}
 					],
@@ -499,6 +399,20 @@
 							"sid": 254657344300974,
 							"parameters": {
 								"layout": "LayoutName = \"Nivel 4\" ? \"Final\" : \"Continuar\""
+							}
+						},
+						{
+							"id": "play",
+							"objectClass": "Audio",
+							"sid": 507030744970209,
+							"parameters": {
+								"audio-file": {
+									"path": "ganar"
+								},
+								"loop": "not-looping",
+								"volume": "0",
+								"stereo-pan": "0",
+								"tag-optional": "\"\""
 							}
 						}
 					],
@@ -1054,6 +968,20 @@
 							"parameters": {
 								"layout": "\"GameOver\""
 							}
+						},
+						{
+							"id": "play",
+							"objectClass": "Audio",
+							"sid": 384477284134820,
+							"parameters": {
+								"audio-file": {
+									"path": "perder ver1"
+								},
+								"loop": "not-looping",
+								"volume": "0",
+								"stereo-pan": "0",
+								"tag-optional": "\"\""
+							}
 						}
 					],
 					"sid": 226016650495031
@@ -1149,6 +1077,20 @@
 							"parameters": {
 								"layout": "\"GameOver\""
 							}
+						},
+						{
+							"id": "play",
+							"objectClass": "Audio",
+							"sid": 777474449604494,
+							"parameters": {
+								"audio-file": {
+									"path": "perder ver1"
+								},
+								"loop": "not-looping",
+								"volume": "0",
+								"stereo-pan": "0",
+								"tag-optional": "\"\""
+							}
 						}
 					],
 					"sid": 865370399071255
@@ -1243,6 +1185,20 @@
 							"sid": 951965439920767,
 							"parameters": {
 								"layout": "\"GameOver\""
+							}
+						},
+						{
+							"id": "play",
+							"objectClass": "Audio",
+							"sid": 344050435870254,
+							"parameters": {
+								"audio-file": {
+									"path": "perder ver1"
+								},
+								"loop": "not-looping",
+								"volume": "0",
+								"stereo-pan": "0",
+								"tag-optional": "\"\""
 							}
 						}
 					],
@@ -1720,6 +1676,20 @@
 									"sid": 438407514472807,
 									"parameters": {
 										"layout": "\"GameOver\""
+									}
+								},
+								{
+									"id": "play",
+									"objectClass": "Audio",
+									"sid": 793548422330321,
+									"parameters": {
+										"audio-file": {
+											"path": "perder ver1"
+										},
+										"loop": "not-looping",
+										"volume": "0",
+										"stereo-pan": "0",
+										"tag-optional": "\"\""
 									}
 								}
 							],
@@ -2211,6 +2181,20 @@
 							"sid": 757720807265175,
 							"parameters": {
 								"tag": "\"audio enemigo\""
+							}
+						},
+						{
+							"id": "play",
+							"objectClass": "Audio",
+							"sid": 379294432718777,
+							"parameters": {
+								"audio-file": {
+									"path": "perder ver1"
+								},
+								"loop": "not-looping",
+								"volume": "0",
+								"stereo-pan": "0",
+								"tag-optional": "\"\""
 							}
 						}
 					],
