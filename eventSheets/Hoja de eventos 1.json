@@ -35,7 +35,7 @@
 			"eventType": "variable",
 			"name": "DuracionNivel",
 			"type": "number",
-			"initialValue": "45",
+			"initialValue": "20",
 			"comment": "",
 			"isStatic": false,
 			"isConstant": false,
@@ -1841,10 +1841,10 @@
 						{
 							"id": "play",
 							"objectClass": "Audio",
-							"sid": 900225805200715,
+							"sid": 856053629438446,
 							"parameters": {
 								"audio-file": {
-									"path": "cartoon-zip"
+									"path": "viento (mp3cut.net)"
 								},
 								"loop": "not-looping",
 								"volume": "0",
@@ -1967,9 +1967,9 @@
 						{
 							"id": "every-x-seconds",
 							"objectClass": "System",
-							"sid": 411089607620469,
+							"sid": 778929177165368,
 							"parameters": {
-								"interval-seconds": "random(5,7)"
+								"interval-seconds": "11"
 							}
 						},
 						{
@@ -2127,14 +2127,23 @@
 					],
 					"actions": [
 						{
+							"id": "set-enabled",
+							"objectClass": "Enemigo",
+							"sid": 350045466419284,
+							"behaviorType": "Bala",
+							"parameters": {
+								"state": "disabled"
+							}
+						},
+						{
 							"id": "create-object",
 							"objectClass": "System",
-							"sid": 827654859711435,
+							"sid": 857448772083839,
 							"parameters": {
 								"object-to-create": "ExplosionRoca",
 								"layer": "0",
-								"x": "Helicoptero.X",
-								"y": "Helicoptero.Y",
+								"x": "Roca2.X",
+								"y": "Roca2.Y",
 								"create-hierarchy": false,
 								"template-name": "\"\""
 							}
@@ -2142,10 +2151,10 @@
 						{
 							"id": "play",
 							"objectClass": "Audio",
-							"sid": 869052678143217,
+							"sid": 171541402537274,
 							"parameters": {
 								"audio-file": {
-									"path": "explosion sfx"
+									"path": "Explosion piedra"
 								},
 								"loop": "not-looping",
 								"volume": "0",
@@ -2154,14 +2163,19 @@
 							}
 						},
 						{
+							"id": "destroy",
+							"objectClass": "Enemigo",
+							"sid": 923819525344415
+						},
+						{
 							"id": "create-object",
 							"objectClass": "System",
-							"sid": 399523341997831,
+							"sid": 288246868308881,
 							"parameters": {
 								"object-to-create": "ExplosionRoca",
 								"layer": "0",
-								"x": "Enemigo.X",
-								"y": "Enemigo.Y",
+								"x": "Helicoptero.X",
+								"y": "Helicoptero.Y",
 								"create-hierarchy": false,
 								"template-name": "\"\""
 							}
@@ -2173,11 +2187,6 @@
 							"parameters": {
 								"visibility": "invisible"
 							}
-						},
-						{
-							"id": "destroy",
-							"objectClass": "Enemigo",
-							"sid": 183496387706360
 						},
 						{
 							"id": "wait",
@@ -2321,10 +2330,10 @@
 						{
 							"id": "play",
 							"objectClass": "Audio",
-							"sid": 796174302179616,
+							"sid": 204533185312708,
 							"parameters": {
 								"audio-file": {
-									"path": "cartoon-zip"
+									"path": "viento (mp3cut.net)"
 								},
 								"loop": "not-looping",
 								"volume": "0",
@@ -2574,58 +2583,6 @@
 						}
 					],
 					"sid": 882903599991498
-				},
-				{
-					"eventType": "block",
-					"conditions": [
-						{
-							"id": "on-collision-with-another-object",
-							"objectClass": "Helicoptero",
-							"sid": 925673561136558,
-							"parameters": {
-								"object": "Fin"
-							}
-						},
-						{
-							"id": "compare-two-values",
-							"objectClass": "System",
-							"sid": 789908994315638,
-							"parameters": {
-								"first-value": "LayoutName",
-								"comparison": 0,
-								"second-value": "\"Nivel 4\""
-							}
-						}
-					],
-					"actions": [
-						{
-							"id": "set-enabled",
-							"objectClass": "Fin",
-							"sid": 958350644098080,
-							"behaviorType": "Bala",
-							"parameters": {
-								"state": "disabled"
-							}
-						},
-						{
-							"id": "go-to-layout-by-name",
-							"objectClass": "System",
-							"sid": 602677916090720,
-							"parameters": {
-								"layout": "\"Creditos\""
-							}
-						},
-						{
-							"id": "set-angle-of-motion",
-							"objectClass": "Fin",
-							"sid": 115716550874901,
-							"behaviorType": "Bala",
-							"parameters": {
-								"angle": "180"
-							}
-						}
-					],
-					"sid": 570629121692125
 				}
 			],
 			"sid": 208023840563344
