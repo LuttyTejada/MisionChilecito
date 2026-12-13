@@ -35,7 +35,7 @@
 			"eventType": "variable",
 			"name": "DuracionNivel",
 			"type": "number",
-			"initialValue": "45",
+			"initialValue": "15",
 			"comment": "",
 			"isStatic": false,
 			"isConstant": false,
@@ -317,13 +317,13 @@
 								{
 									"id": "play",
 									"objectClass": "Audio",
-									"sid": 380162483912568,
+									"sid": 220622666284222,
 									"parameters": {
 										"audio-file": {
 											"path": "Nivel 4"
 										},
 										"loop": "looping",
-										"volume": "-6",
+										"volume": "-5",
 										"stereo-pan": "0",
 										"tag-optional": "\"musica\""
 									}
@@ -468,13 +468,13 @@
 						{
 							"id": "play",
 							"objectClass": "Audio",
-							"sid": 148907994645953,
+							"sid": 564677366082202,
 							"parameters": {
 								"audio-file": {
 									"path": "ganar"
 								},
 								"loop": "not-looping",
-								"volume": "100",
+								"volume": "120",
 								"stereo-pan": "0",
 								"tag-optional": "\"\""
 							}
@@ -2141,6 +2141,27 @@
 					"eventType": "block",
 					"conditions": [
 						{
+							"id": "is-outside-layout",
+							"objectClass": "Enemigo",
+							"sid": 822463981768299
+						}
+					],
+					"actions": [
+						{
+							"id": "stop",
+							"objectClass": "Audio",
+							"sid": 740022599990236,
+							"parameters": {
+								"tag": "\"audio enemigo\""
+							}
+						}
+					],
+					"sid": 605883182161887
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
 							"id": "on-collision-with-another-object",
 							"objectClass": "Helicoptero",
 							"sid": 710428129781619,
@@ -2324,10 +2345,10 @@
 						{
 							"id": "start-timer",
 							"objectClass": "Helicoptero",
-							"sid": 741003344318159,
+							"sid": 547123090612416,
 							"behaviorType": "Temporizador",
 							"parameters": {
-								"duration": "5",
+								"duration": "4",
 								"type": "once",
 								"tag": "\"Viento\""
 							}
@@ -2418,10 +2439,10 @@
 						{
 							"id": "start-timer",
 							"objectClass": "Helicoptero",
-							"sid": 749847191653497,
+							"sid": 709949026978697,
 							"behaviorType": "Temporizador",
 							"parameters": {
-								"duration": "3",
+								"duration": "2",
 								"type": "once",
 								"tag": "\"CaidaViento\""
 							}

@@ -22,13 +22,13 @@
 				{
 					"id": "play",
 					"objectClass": "Audio",
-					"sid": 723731611951282,
+					"sid": 159250830777907,
 					"parameters": {
 						"audio-file": {
 							"path": "Menu - Seven Reasons"
 						},
 						"loop": "looping",
-						"volume": "0",
+						"volume": "-4",
 						"stereo-pan": "0",
 						"tag-optional": "\"musica\""
 					}
